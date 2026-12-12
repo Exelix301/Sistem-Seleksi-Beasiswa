@@ -1,0 +1,31 @@
+model,fitur,nilai,jenis,odds_ratio_per_1sd
+Logistic Regression,ip_kumulatif,2.685023689776051,koefisien (fitur terstandarisasi),14.658548633883877
+Logistic Regression,ip_semester,-0.19105697376631192,koefisien (fitur terstandarisasi),0.8260855216069657
+Logistic Regression,prestasi_akademik,0.6149881978958904,koefisien (fitur terstandarisasi),1.8496347698473907
+Logistic Regression,prestasi_non_akademik,0.11629625688698987,koefisien (fitur terstandarisasi),1.1233286166809335
+Logistic Regression,aktif_organisasi,0.18339350808824184,koefisien (fitur terstandarisasi),1.2012870312473085
+Logistic Regression,status_cuti,-0.10034800959281018,koefisien (fitur terstandarisasi),0.9045225807209298
+Logistic Regression,penghasilan_ayah_kode,-0.8546548934046517,koefisien (fitur terstandarisasi),0.4254299844446292
+Logistic Regression,penghasilan_ibu_kode,-0.39589357455284324,koefisien (fitur terstandarisasi),0.6730783247874397
+Logistic Regression,pendidikan_ayah_kode,-0.026537028435689256,koefisien (fitur terstandarisasi),0.9738119844334885
+Logistic Regression,pendidikan_ibu_kode,0.44376382075624554,koefisien (fitur terstandarisasi),1.5585623420743988
+Logistic Regression,ayah_meninggal,0.28526877983803706,koefisien (fitur terstandarisasi),1.3301194893810577
+Logistic Regression,ibu_meninggal,0.12421984409834025,koefisien (fitur terstandarisasi),1.1322647653656182
+Logistic Regression,orang_tua_menikah,0.24033529108860918,koefisien (fitur terstandarisasi),1.2716754602978837
+Logistic Regression,anak_ke,-0.27604411685255736,koefisien (fitur terstandarisasi),0.758779455061483
+Logistic Regression,jumlah_saudara,0.01298263257589332,koefisien (fitur terstandarisasi),1.0130672728380479
+AdaBoost,ip_kumulatif,0.8091571442471507,feature_importances_,
+AdaBoost,ip_semester,0.0,feature_importances_,
+AdaBoost,prestasi_akademik,0.16658678944726651,feature_importances_,
+AdaBoost,prestasi_non_akademik,0.0,feature_importances_,
+AdaBoost,aktif_organisasi,0.0,feature_importances_,
+AdaBoost,status_cuti,0.0,feature_importances_,
+AdaBoost,penghasilan_ayah_kode,0.024256066305568,feature_importances_,
+AdaBoost,penghasilan_ibu_kode,5.630094784025091e-15,feature_importances_,
+AdaBoost,pendidikan_ayah_kode,0.0,feature_importances_,
+AdaBoost,pendidikan_ibu_kode,9.108615863562154e-15,feature_importances_,
+AdaBoost,ayah_meninggal,0.0,feature_importances_,
+AdaBoost,ibu_meninggal,0.0,feature_importances_,
+AdaBoost,orang_tua_menikah,0.0,feature_importances_,
+AdaBoost,anak_ke,0.0,feature_importances_,
+AdaBoost,jumlah_saudara,0.0,feature_importances_,

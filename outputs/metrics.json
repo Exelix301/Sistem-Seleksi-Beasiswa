@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "seed": 42,
+    "test_size": 0.3,
+    "cv_folds": 5,
+    "n_total": 582,
+    "n_train": 407,
+    "n_test": 175,
+    "penerima_train": 55,
+    "penerima_test": 23,
+    "fitur": [
+      "ip_kumulatif",
+      "ip_semester",
+      "prestasi_akademik",
+      "prestasi_non_akademik",
+      "aktif_organisasi",
+      "status_cuti",
+      "penghasilan_ayah_kode",
+      "penghasilan_ibu_kode",
+      "pendidikan_ayah_kode",
+      "pendidikan_ibu_kode",
+      "ayah_meninggal",
+      "ibu_meninggal",
+      "orang_tua_menikah",
+      "anak_ke",
+      "jumlah_saudara"
+    ],
+    "kolom_dikeluarkan_dari_fitur": [
+      "id_mahasiswa",
+      "audit_jenis_kelamin",
+      "audit_agama",
+      "audit_kabupaten_asal"
+    ],
+    "scoring_seleksi_model": "F1 kelas penerima (refit), tie-break ROC-AUC CV",
+    "versi": {
+      "python": "3.13.7",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.2",
+      "numpy": "2.4.4"
+    },
+    "ambang_klasifikasi_model": 0.5
+  },
+  "model_terbaik": "Logistic Regression",
+  "alasan_pemilihan": "F1 kelas penerima rata-rata CV 5-fold pada data latih (bukan data uji).",
+  "models": {
+    "Logistic Regression": {
+      "best_params": {
+        "clf__C": 10.0
+      },
+      "cv_5fold_train": {
+        "accuracy": {
+          "mean": 0.833032219211081,
+          "std": 0.021942109849125764
+        },
+        "precision": {
+          "mean": 0.4380928023383267,
+          "std": 0.041519469913151634
+        },
+        "recall": {
+          "mean": 0.8,
+          "std": 0.06803013430498074
+        },
+        "f1": {
+          "mean": 0.5649261317430196,
+          "std": 0.04500727873039901
+        },
+        "roc_auc": {
+          "mean": 0.8653630876166087,
+          "std": 0.027159132301001362
+        },
+        "pr_auc": {
+          "mean": 0.4769305141389849,
+          "std": 0.05488287641761979
+        }
+      },
+      "train": {
+        "accuracy": 0.8476658476658476,
+        "precision": 0.4672897196261682,
+        "recall": 0.9090909090909091,
+        "f1": 0.6172839506172839,
+        "roc_auc": 0.9108987603305785,
+        "pr_auc": 0.4909944019850665,
+        "confusion_matrix": {
+          "tn": 295,
+          "fp": 57,
+          "fn": 5,
+          "tp": 50
+        }
+      },
+      "test": {
+        "accuracy": 0.8285714285714286,
+        "precision": 0.4146341463414634,
+        "recall": 0.7391304347826086,
+        "f1": 0.53125,
+        "roc_auc": 0.9018878718535468,
+        "pr_auc": 0.6031418712213719,
+        "confusion_matrix": {
+          "tn": 128,
+          "fp": 24,
+          "fn": 6,
+          "tp": 17
+        }
+      },
+      "test_bootstrap_ci95": {
+        "precision": [
+          0.2666176470588235,
+          0.5660759816420193
+        ],
+        "recall": [
+          0.5498863636363637,
+          0.9090909090909091
+        ],
+        "f1": [
+          0.3665909090909091,
+          0.6666666666666666
+        ],
+        "roc_auc": [
+          0.8354449619535008,
+          0.9548432938118634
+        ],
+        "n_bootstrap_valid": 1000
+      }
+    },
+    "AdaBoost": {
+      "best_params": {
+        "clf__estimator__max_depth": 2,
+        "clf__learning_rate": 0.5,
+        "clf__n_estimators": 25
+      },
+      "cv_5fold_train": {
+        "accuracy": {
+          "mean": 0.8259861487503765,
+          "std": 0.10312164742851318
+        },
+        "precision": {
+          "mean": 0.49014319014319013,
+          "std": 0.12681492149503756
+        },
+        "recall": {
+          "mean": 0.6545454545454545,
+          "std": 0.17627926754241197
+        },
+        "f1": {
+          "mean": 0.5284734133790738,
+          "std": 0.07194799169415361
+        },
+        "roc_auc": {
+          "mean": 0.8758404975306384,
+          "std": 0.013018757206373025
+        },
+        "pr_auc": {
+          "mean": 0.45500437012211387,
+          "std": 0.026307723602399056
+        }
+      },
+      "train": {
+        "accuracy": 0.8796068796068796,
+        "precision": 0.5555555555555556,
+        "recall": 0.5454545454545454,
+        "f1": 0.5504587155963303,
+        "roc_auc": 0.8885072314049587,
+        "pr_auc": 0.45889476099539606,
+        "confusion_matrix": {
+          "tn": 328,
+          "fp": 24,
+          "fn": 25,
+          "tp": 30
+        }
+      },
+      "test": {
+        "accuracy": 0.8914285714285715,
+        "precision": 0.5769230769230769,
+        "recall": 0.6521739130434783,
+        "f1": 0.6122448979591837,
+        "roc_auc": 0.8606979405034325,
+        "pr_auc": 0.4609030100334448,
+        "confusion_matrix": {
+          "tn": 141,
+          "fp": 11,
+          "fn": 8,
+          "tp": 15
+        }
+      },
+      "test_bootstrap_ci95": {
+        "precision": [
+          0.38095238095238093,
+          0.7619747899159662
+        ],
+        "recall": [
+          0.44427083333333334,
+          0.8461538461538461
+        ],
+        "f1": [
+          0.43902439024390244,
+          0.75
+        ],
+        "roc_auc": [
+          0.7699215392902028,
+          0.9326036014384391
+        ],
+        "n_bootstrap_valid": 1000
+      }
+    }
+  },
+  "sistem_hibrida_data_uji": {
+    "hibrida_model_dan_aturan": {
+      "jumlah_per_keputusan": {
+        "Layak dipertimbangkan": 49,
+        "Perlu pertimbangan tambahan": 10,
+        "Belum layak": 116
+      },
+      "penerima_asli_per_keputusan": {
+        "Layak dipertimbangkan": 19,
+        "Perlu pertimbangan tambahan": 3,
+        "Belum layak": 1
+      },
+      "layak_saja_sebagai_positif": {
+        "precision": 0.3877551020408163,
+        "recall": 0.8260869565217391,
+        "f1": 0.5277777777777778
+      },
+      "layak_atau_perlu_sebagai_positif": {
+        "precision": 0.3728813559322034,
+        "recall": 0.9565217391304348,
+        "f1": 0.5365853658536586
+      }
+    },
+    "hanya_model": {
+      "jumlah_per_keputusan": {
+        "Layak dipertimbangkan": 32,
+        "Perlu pertimbangan tambahan": 21,
+        "Belum layak": 122
+      },
+      "penerima_asli_per_keputusan": {
+        "Layak dipertimbangkan": 16,
+        "Perlu pertimbangan tambahan": 5,
+        "Belum layak": 2
+      },
+      "layak_saja_sebagai_positif": {
+        "precision": 0.5,
+        "recall": 0.6956521739130435,
+        "f1": 0.5818181818181818
+      },
+      "layak_atau_perlu_sebagai_positif": {
+        "precision": 0.39622641509433965,
+        "recall": 0.9130434782608695,
+        "f1": 0.5526315789473685
+      }
+    },
+    "hanya_aturan": {
+      "jumlah_per_keputusan": {
+        "Layak dipertimbangkan": 58,
+        "Perlu pertimbangan tambahan": 23,
+        "Belum layak": 94
+      },
+      "penerima_asli_per_keputusan": {
+        "Layak dipertimbangkan": 21,
+        "Perlu pertimbangan tambahan": 1,
+        "Belum layak": 1
+      },
+      "layak_saja_sebagai_positif": {
+        "precision": 0.3620689655172414,
+        "recall": 0.9130434782608695,
+        "f1": 0.5185185185185185
+      },
+      "layak_atau_perlu_sebagai_positif": {
+        "precision": 0.2716049382716049,
+        "recall": 0.9565217391304348,
+        "f1": 0.4230769230769231
+      }
+    },
+    "catatan": "Ambang keputusan CF (>=0,30 layak; <=-0,30 belum layak) ditetapkan sebelum evaluasi dan tidak dituning pada data uji. 'hanya_model' memakai CF=2p-1 saja; 'hanya_aturan' memakai CF aturan saja."
+  }
+}

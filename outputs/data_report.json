@@ -1,0 +1,206 @@
+{
+  "berkas": "data\\dataset_beasiswa_model.csv",
+  "jumlah_baris_awal": 582,
+  "jumlah_kolom": 20,
+  "tipe_data": {
+    "id_mahasiswa": "str",
+    "ip_kumulatif": "float64",
+    "ip_semester": "float64",
+    "prestasi_akademik": "int64",
+    "prestasi_non_akademik": "int64",
+    "aktif_organisasi": "int64",
+    "status_cuti": "int64",
+    "penghasilan_ayah_kode": "int64",
+    "penghasilan_ibu_kode": "int64",
+    "pendidikan_ayah_kode": "int64",
+    "pendidikan_ibu_kode": "int64",
+    "ayah_meninggal": "int64",
+    "ibu_meninggal": "int64",
+    "orang_tua_menikah": "int64",
+    "anak_ke": "int64",
+    "jumlah_saudara": "int64",
+    "audit_jenis_kelamin": "str",
+    "audit_agama": "str",
+    "audit_kabupaten_asal": "str",
+    "label_mendapat_beasiswa": "int64"
+  },
+  "kolom_tambahan_hanya_pemeriksaan": [],
+  "kolom_tambahan_hanya_audit": [],
+  "missing_per_kolom": {},
+  "duplikat_id": 0,
+  "duplikat_baris_penuh": 0,
+  "duplikat_baris_tanpa_id_(dilaporkan_saja)": 0,
+  "peringatan_anak_ke_melebihi_saudara_plus_1": 0,
+  "baris_dikeluarkan": [],
+  "jumlah_baris_akhir": 582,
+  "distribusi_target": {
+    "0_bukan_penerima": 504,
+    "1_penerima": 78,
+    "proporsi_penerima": 0.134
+  },
+  "rasio_ketidakseimbangan_(mayoritas:minoritas)": 6.46,
+  "akurasi_baseline_tebak_mayoritas": 0.866,
+  "catatan_ketidakseimbangan": "Kelas penerima minoritas; akurasi menyesatkan sehingga model dipilih berdasarkan F1 kelas penerima dan memakai class_weight='balanced'.",
+  "statistik_deskriptif_fitur": {
+    "ip_kumulatif": {
+      "count": 582.0,
+      "mean": 3.1613,
+      "std": 0.5621,
+      "min": 1.65,
+      "25%": 2.8825,
+      "50%": 3.25,
+      "75%": 3.5775,
+      "max": 3.97
+    },
+    "ip_semester": {
+      "count": 582.0,
+      "mean": 3.1269,
+      "std": 0.602,
+      "min": 1.35,
+      "25%": 2.8425,
+      "50%": 3.21,
+      "75%": 3.59,
+      "max": 4.0
+    },
+    "prestasi_akademik": {
+      "count": 582.0,
+      "mean": 0.6014,
+      "std": 1.3273,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 6.0
+    },
+    "prestasi_non_akademik": {
+      "count": 582.0,
+      "mean": 0.9708,
+      "std": 1.5931,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 5.0
+    },
+    "aktif_organisasi": {
+      "count": 582.0,
+      "mean": 0.4536,
+      "std": 0.4983,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 1.0
+    },
+    "status_cuti": {
+      "count": 582.0,
+      "mean": 0.134,
+      "std": 0.341,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0
+    },
+    "penghasilan_ayah_kode": {
+      "count": 582.0,
+      "mean": 2.9931,
+      "std": 2.1549,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 3.0,
+      "75%": 5.0,
+      "max": 7.0
+    },
+    "penghasilan_ibu_kode": {
+      "count": 582.0,
+      "mean": 2.055,
+      "std": 2.3462,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 4.0,
+      "max": 7.0
+    },
+    "pendidikan_ayah_kode": {
+      "count": 582.0,
+      "mean": 3.0636,
+      "std": 2.0638,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 3.0,
+      "75%": 5.0,
+      "max": 6.0
+    },
+    "pendidikan_ibu_kode": {
+      "count": 582.0,
+      "mean": 2.9433,
+      "std": 1.9962,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 3.0,
+      "75%": 5.0,
+      "max": 6.0
+    },
+    "ayah_meninggal": {
+      "count": 582.0,
+      "mean": 0.1409,
+      "std": 0.3482,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0
+    },
+    "ibu_meninggal": {
+      "count": 582.0,
+      "mean": 0.0636,
+      "std": 0.2442,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0
+    },
+    "orang_tua_menikah": {
+      "count": 582.0,
+      "mean": 0.7371,
+      "std": 0.4406,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0
+    },
+    "anak_ke": {
+      "count": 582.0,
+      "mean": 2.4313,
+      "std": 1.4566,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 2.0,
+      "75%": 3.0,
+      "max": 6.0
+    },
+    "jumlah_saudara": {
+      "count": 582.0,
+      "mean": 3.7113,
+      "std": 1.7832,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 4.0,
+      "75%": 5.0,
+      "max": 6.0
+    }
+  },
+  "pembagian_data": {
+    "test_size": 0.3,
+    "random_state": 42,
+    "stratified": true,
+    "n_latih": 407,
+    "penerima_latih": 55,
+    "n_uji": 175,
+    "penerima_uji": 23,
+    "akurasi_baseline_mayoritas_data_uji": 0.8686
+  }
+}

@@ -1,0 +1,13 @@
+Kode,IF,THEN,CF,Jenis,Keterangan
+D1,penghasilan_ayah_rendah AND penghasilan_ibu_rendah,ekonomi_rendah,0.9,turunan,Penghasilan ayah dan ibu keduanya rendah -> ekonomi keluarga rendah
+D2,ortu_tidak_menikah AND NOT ortu_meninggal,ortu_bercerai,0.7,turunan,Orang tua tidak menikah/tidak bersama dan tidak ada yang meninggal -> dianggap bercerai (CF < 1 karena data tidak membedakan cerai dan alasan lain)
+R1,ipk_tinggi AND ekonomi_rendah,layak,0.8,dukung,IPK tinggi dan penghasilan orang tua rendah meningkatkan kelayakan
+R2,ipk_tinggi AND prestasi_akademik_ada,layak,0.7,dukung,IPK tinggi disertai prestasi akademik meningkatkan kelayakan
+R3,organisasi_aktif AND ipk_memadai,layak,0.4,dukung,Aktif organisasi dan IPK memadai meningkatkan kelayakan
+R4,ortu_meninggal AND ekonomi_rendah AND ipk_memadai,layak,0.6,dukung,Orang tua meninggal disertai penghasilan rendah (dan IPK memadai) meningkatkan prioritas
+R5,saudara_banyak AND ekonomi_rendah AND ipk_memadai,layak,0.4,dukung,Saudara banyak dan penghasilan rendah (dan IPK memadai) meningkatkan prioritas
+R6,prestasi_nonakademik_ada,layak,0.3,dukung,Prestasi non-akademik menambah skor kelayakan
+R7,ortu_bercerai AND ekonomi_rendah AND ipk_memadai,layak,0.3,dukung,Orang tua bercerai disertai penghasilan rendah (dan IPK memadai) menambah pertimbangan
+R8,status_cuti,layak,-0.8,lemahkan,Status cuti menurunkan kelayakan
+R9,ip_semester_rendah,layak,-0.5,lemahkan,IP semester rendah menurunkan kelayakan
+R10,ipk_rendah,layak,-0.6,lemahkan,IPK kumulatif di bawah batas memadai menurunkan kelayakan (aturan tambahan di luar tema awal)
