@@ -1,0 +1,83 @@
+{
+  "best_model": "Logistic Regression",
+  "features": [
+    "ip_kumulatif",
+    "ip_semester",
+    "prestasi_akademik",
+    "prestasi_non_akademik",
+    "aktif_organisasi",
+    "status_cuti",
+    "penghasilan_ayah_kode",
+    "penghasilan_ibu_kode",
+    "pendidikan_ayah_kode",
+    "pendidikan_ibu_kode",
+    "ayah_meninggal",
+    "ibu_meninggal",
+    "orang_tua_menikah",
+    "anak_ke",
+    "jumlah_saudara"
+  ],
+  "seed": 42,
+  "train_median": {
+    "ip_kumulatif": 3.25,
+    "ip_semester": 3.21,
+    "prestasi_akademik": 0.0,
+    "prestasi_non_akademik": 0.0,
+    "aktif_organisasi": 0.0,
+    "status_cuti": 0.0,
+    "penghasilan_ayah_kode": 3.0,
+    "penghasilan_ibu_kode": 0.0,
+    "pendidikan_ayah_kode": 3.0,
+    "pendidikan_ibu_kode": 3.0,
+    "ayah_meninggal": 0.0,
+    "ibu_meninggal": 0.0,
+    "orang_tua_menikah": 1.0,
+    "anak_ke": 2.0,
+    "jumlah_saudara": 4.0
+  },
+  "train_min": {
+    "ip_kumulatif": 1.65,
+    "ip_semester": 1.35,
+    "prestasi_akademik": 0.0,
+    "prestasi_non_akademik": 0.0,
+    "aktif_organisasi": 0.0,
+    "status_cuti": 0.0,
+    "penghasilan_ayah_kode": 0.0,
+    "penghasilan_ibu_kode": 0.0,
+    "pendidikan_ayah_kode": 0.0,
+    "pendidikan_ibu_kode": 0.0,
+    "ayah_meninggal": 0.0,
+    "ibu_meninggal": 0.0,
+    "orang_tua_menikah": 0.0,
+    "anak_ke": 1.0,
+    "jumlah_saudara": 1.0
+  },
+  "train_max": {
+    "ip_kumulatif": 3.97,
+    "ip_semester": 4.0,
+    "prestasi_akademik": 6.0,
+    "prestasi_non_akademik": 5.0,
+    "aktif_organisasi": 1.0,
+    "status_cuti": 1.0,
+    "penghasilan_ayah_kode": 7.0,
+    "penghasilan_ibu_kode": 7.0,
+    "pendidikan_ayah_kode": 6.0,
+    "pendidikan_ibu_kode": 6.0,
+    "ayah_meninggal": 1.0,
+    "ibu_meninggal": 1.0,
+    "orang_tua_menikah": 1.0,
+    "anak_ke": 6.0,
+    "jumlah_saudara": 6.0
+  },
+  "thresholds": {
+    "ipk_tinggi": 3.5,
+    "ipk_memadai": 3.25,
+    "ip_semester_rendah": 2.75,
+    "penghasilan_rendah_maks": 2,
+    "saudara_banyak_min": 5
+  },
+  "decision_thresholds": {
+    "layak": 0.3,
+    "belum": -0.3
+  }
+}
