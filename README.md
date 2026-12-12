@@ -2,21 +2,6 @@
 
 Proyek UAS Kecerdasan Buatan. Sistem ini **alat bantu**, bukan pengambil keputusan final.
 
-## Struktur
-
-```
-beasiswa_uho/
-├── data/dataset_beasiswa_model.csv   # dataset (salinan dari lampiran)
-├── model.py        # validasi data, preprocessing, 2 model, CV, evaluasi, simpan model, audit bias, grafik
-├── rules.py        # forward chaining (2 aturan turunan + 10 aturan) + certainty factor + integrasi
-├── app.py          # antarmuka Streamlit
-├── tests/test_rules.py
-├── models/         # best_model.joblib (pipeline lengkap), preprocessor.joblib, model_meta.json
-├── outputs/        # metrics.json, cv_results.csv, confusion_matrix.png, roc_curve.png, architecture.png, dll.
-├── requirements.txt
-└── README.md
-```
-
 ## Cara menjalankan
 
 ```bash
@@ -71,17 +56,3 @@ berulang sampai tidak ada aturan baru; fakta turunan (`ekonomi_rendah`, `ortu_be
 
 Daftar aturan lengkap ada di `outputs/rules_table.csv` dan tab "Tentang" aplikasi.
 
-## Catatan dataset dan asumsi (mohon dikonfirmasi)
-
-1. Kode penghasilan 0–7 **diasumsikan naik seiring penghasilan**; "rendah" = kode ≤ 2 (`penghasilan_rendah_maks`).
-   Pemetaan kode ke rupiah tidak ada di data.
-2. `orang_tua_menikah = 0` selalu terjadi bila ada orang tua yang meninggal; sisanya (37 baris) diperlakukan sebagai
-   "bercerai/tidak bersama" dengan CF 0,70 pada aturan D2, karena data tidak membedakan sebabnya.
-3. Ambang IPK (tinggi ≥ 3,50; memadai ≥ 3,25; IP semester rendah < 2,75), semua CF aturan, dan ambang keputusan adalah
-   usulan penulis, **belum divalidasi terhadap kriteria resmi beasiswa UHO**. IPK 3,25 sama dengan nilai terendah
-   penerima pada data.
-4. Dataset kecil (582 baris, 78 penerima = 13,4%) dengan data uji hanya 23 penerima, sehingga metrik berfluktuasi
-   besar (lihat CI bootstrap di `metrics.json`). Draf paper Anda sudah menyebut kemungkinan data bersifat sintetis;
-   laporkan hasilnya sebagai simulasi kecuali asal data terverifikasi.
-5. Baris tidak dihapus bila tidak bermasalah. Bila ada baris dikeluarkan, ia tercatat di `data_report.json`.
-6. Audit bias bersifat deskriptif (bukan uji statistik) dan kelompok kecil (mis. agama minoritas) tidak andal.
