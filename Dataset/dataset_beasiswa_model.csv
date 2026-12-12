@@ -1,0 +1,583 @@
+id_mahasiswa,ip_kumulatif,ip_semester,prestasi_akademik,prestasi_non_akademik,aktif_organisasi,status_cuti,penghasilan_ayah_kode,penghasilan_ibu_kode,pendidikan_ayah_kode,pendidikan_ibu_kode,ayah_meninggal,ibu_meninggal,orang_tua_menikah,anak_ke,jumlah_saudara,audit_jenis_kelamin,audit_agama,audit_kabupaten_asal,label_mendapat_beasiswa
+M001,2.47,2.55,0,0,0,0,0,0,0,4,0,1,0,5,6,Laki-laki,Katolik,Buton Tengah,0
+M002,3.25,3.1,1,0,1,0,2,2,4,1,0,0,1,4,6,Perempuan,Islam,Buton Selatan,1
+M003,3.25,3.36,0,1,1,0,4,0,1,0,0,0,1,3,3,Laki-laki,Islam,Konawe Kepulauan,1
+M004,3.08,3.13,0,0,0,0,2,0,3,1,0,0,1,1,1,Laki-laki,Islam,Muna Barat,0
+M005,3.51,3.4,1,0,0,0,3,6,1,2,0,0,0,1,5,Laki-laki,Islam,Buton Selatan,0
+M006,3.76,3.75,0,4,1,0,6,6,6,0,0,0,0,2,3,Laki-laki,Kristen,Bombana,0
+M007,2.89,2.81,0,1,1,0,5,6,4,4,0,0,1,6,6,Laki-laki,Islam,Konawe Utara,0
+M008,3.54,3.35,2,0,0,0,3,6,6,0,0,0,0,3,4,Laki-laki,Kristen,Buton Tengah,0
+M009,3.49,3.31,1,0,0,0,2,4,0,3,0,0,1,2,3,Laki-laki,Islam,Kendari,0
+M010,2.56,2.53,0,0,0,0,6,2,6,0,0,0,1,1,6,Perempuan,Islam,Wakatobi,0
+M011,2.46,2.43,0,0,0,0,0,3,6,1,1,0,0,5,6,Laki-laki,Islam,Kolaka Timur,0
+M012,3.06,2.97,0,1,0,0,0,0,3,1,1,0,0,5,5,Laki-laki,Islam,Konawe,0
+M013,3.83,3.73,2,5,1,0,1,6,2,0,0,0,1,4,4,Perempuan,Islam,Konawe Selatan,0
+M014,2.97,2.68,0,0,1,0,2,6,4,5,0,0,1,1,1,Laki-laki,Islam,Konawe Selatan,0
+M015,3.43,3.17,0,0,0,0,1,0,3,5,0,0,1,3,3,Perempuan,Islam,Konawe Kepulauan,0
+M016,3.45,3.19,0,0,1,0,1,7,2,4,0,0,1,1,4,Laki-laki,Islam,Buton Selatan,0
+M017,3.22,3.3,0,0,0,0,7,6,4,3,0,0,1,4,5,Perempuan,Islam,Buton Selatan,0
+M018,1.76,1.91,0,0,0,0,6,0,4,4,0,0,1,6,6,Perempuan,Islam,Kendari,0
+M019,3.79,3.85,1,3,1,0,5,0,3,4,0,0,1,3,5,Perempuan,Islam,Wakatobi,0
+M020,2.87,2.95,0,0,1,0,0,1,1,5,0,0,1,1,1,Laki-laki,Islam,Konawe Kepulauan,0
+M021,3.89,3.8,1,2,1,0,0,2,0,6,1,0,0,2,2,Perempuan,Islam,Kolaka,1
+M022,2.44,2.34,0,0,0,0,1,0,2,2,0,0,1,3,4,Perempuan,Islam,Wakatobi,0
+M023,3.85,3.71,0,0,0,0,5,6,1,4,0,0,1,5,5,Perempuan,Islam,Muna Barat,0
+M024,3.75,3.67,0,0,0,0,6,6,2,6,0,0,1,3,4,Perempuan,Islam,Buton,0
+M025,2.82,2.6,0,0,1,0,0,0,2,4,1,0,0,2,2,Laki-laki,Hindu,Kendari,0
+M026,3.06,3.21,0,0,0,0,3,0,5,6,0,0,1,3,3,Perempuan,Islam,Konawe Kepulauan,0
+M027,3.66,3.74,0,0,0,0,3,5,3,2,0,0,1,1,2,Perempuan,Islam,Konawe Utara,0
+M028,3.13,3.38,1,0,1,0,4,2,0,4,0,0,1,2,3,Perempuan,Kristen,Buton,0
+M029,3.79,3.92,2,3,1,0,5,0,6,3,0,0,1,1,5,Perempuan,Islam,Kendari,0
+M030,2.84,2.78,0,0,1,0,0,2,0,3,0,0,1,1,4,Perempuan,Islam,Bombana,0
+M031,3.47,3.19,0,5,1,0,6,0,6,3,0,0,1,6,6,Perempuan,Islam,Bombana,0
+M032,2.43,2.58,0,0,1,0,3,5,0,2,0,0,1,1,2,Laki-laki,Islam,Muna,0
+M033,2.32,1.99,0,1,0,0,4,0,6,5,0,0,1,4,6,Laki-laki,Islam,Bombana,0
+M034,3.84,3.87,2,5,1,0,2,5,2,6,0,0,1,4,4,Laki-laki,Islam,Konawe,1
+M035,2.83,3.03,0,1,0,0,6,4,0,0,0,0,1,3,3,Laki-laki,Kristen,Konawe Kepulauan,0
+M036,2.86,2.87,0,0,1,0,0,2,1,0,1,0,0,2,5,Perempuan,Islam,Kolaka,0
+M037,2.87,2.86,0,0,0,0,4,1,1,2,0,0,1,1,5,Laki-laki,Islam,Kolaka,0
+M038,3.62,3.49,0,0,0,0,0,0,6,2,1,0,0,1,1,Perempuan,Islam,Konawe,1
+M039,3.27,3.45,0,5,1,0,0,6,0,2,0,0,1,1,4,Laki-laki,Islam,Wakatobi,0
+M040,2.8,2.65,0,0,0,0,7,0,0,3,0,0,1,3,6,Laki-laki,Islam,Buton Tengah,0
+M041,3.92,3.91,1,1,1,0,2,0,4,0,0,0,1,3,6,Laki-laki,Islam,Kolaka Utara,0
+M042,3.97,4.0,1,5,1,0,4,0,3,4,0,1,0,2,2,Perempuan,Islam,Kendari,0
+M043,3.11,3.17,0,0,1,0,3,1,5,2,0,0,1,5,5,Perempuan,Islam,Kolaka,0
+M044,3.62,3.57,1,0,0,0,0,0,6,1,1,0,0,3,4,Laki-laki,Kristen,Kendari,0
+M045,3.46,3.36,1,3,1,0,6,0,0,6,0,1,0,1,1,Perempuan,Islam,Wakatobi,0
+M046,3.36,3.21,0,0,1,0,2,2,6,1,0,0,1,5,5,Perempuan,Islam,Baubau,0
+M047,3.09,2.91,0,0,0,0,5,4,3,6,0,0,1,3,3,Laki-laki,Islam,Kendari,0
+M048,3.41,3.6,1,0,1,0,4,0,5,2,0,0,1,1,3,Perempuan,Islam,Muna,0
+M049,3.36,3.23,1,0,0,0,5,0,5,5,0,0,1,3,6,Perempuan,Islam,Buton Selatan,0
+M050,3.82,3.86,1,4,1,0,0,0,3,6,1,0,0,3,6,Perempuan,Islam,Kolaka Utara,0
+M051,3.82,3.94,0,0,0,0,2,2,1,0,0,0,0,5,5,Laki-laki,Islam,Buton Selatan,1
+M052,3.03,2.75,1,1,1,0,1,6,0,6,0,0,1,1,1,Laki-laki,Islam,Konawe Utara,0
+M053,3.0,3.15,1,0,1,0,2,0,5,3,0,1,0,1,2,Perempuan,Islam,Konawe,0
+M054,3.77,3.75,2,3,1,0,4,7,1,6,0,0,1,1,1,Perempuan,Islam,Muna Barat,1
+M055,2.54,2.56,0,1,0,0,3,5,3,5,0,0,1,1,1,Perempuan,Islam,Konawe Selatan,0
+M056,3.53,3.22,0,4,1,0,1,4,2,0,0,0,1,1,1,Perempuan,Islam,Wakatobi,0
+M057,3.59,3.63,2,0,0,0,2,6,3,6,0,0,1,1,1,Laki-laki,Islam,Konawe,0
+M058,3.38,3.47,1,0,0,0,5,0,3,0,0,1,0,4,4,Laki-laki,Islam,Buton Utara,0
+M059,3.91,3.94,1,5,1,0,2,0,3,0,0,0,1,5,5,Perempuan,Islam,Bombana,0
+M060,3.21,3.22,0,0,0,0,5,6,6,2,0,0,1,3,5,Perempuan,Islam,Buton Tengah,0
+M061,2.44,2.06,0,0,0,0,0,1,6,6,1,0,0,3,5,Laki-laki,Islam,Buton Utara,0
+M062,3.68,3.82,2,0,0,0,0,2,4,5,1,0,0,4,6,Laki-laki,Islam,Konawe Kepulauan,1
+M063,3.03,3.05,0,1,0,0,0,0,1,6,1,0,0,1,1,Laki-laki,Islam,Konawe Utara,0
+M064,1.95,1.53,0,0,0,0,3,3,5,0,0,0,1,1,4,Perempuan,Islam,Bombana,0
+M065,1.91,1.72,0,0,0,0,3,0,0,3,0,0,1,1,2,Perempuan,Islam,Kolaka Utara,0
+M066,3.04,3.12,0,3,1,0,2,4,2,2,0,0,0,1,3,Perempuan,Islam,Kolaka Timur,0
+M067,2.82,2.9,0,0,0,0,4,0,0,4,0,0,1,3,6,Laki-laki,Islam,Buton Tengah,0
+M068,3.71,3.75,1,0,0,0,1,0,2,3,0,0,1,1,1,Perempuan,Islam,Wakatobi,0
+M069,3.47,3.34,0,4,1,0,4,0,5,6,0,0,1,2,6,Laki-laki,Islam,Konawe,1
+M070,2.62,2.36,0,0,1,0,4,3,2,5,0,0,1,6,6,Laki-laki,Islam,Buton,0
+M071,2.61,2.19,0,0,0,0,4,2,2,0,0,0,1,2,4,Perempuan,Islam,Kolaka Utara,0
+M072,3.55,3.38,1,0,0,0,4,0,3,1,0,0,1,3,4,Perempuan,Islam,Wakatobi,0
+M073,1.65,1.81,0,0,0,0,6,0,0,1,0,0,1,2,2,Laki-laki,Islam,Buton,0
+M074,3.5,3.4,0,1,1,0,6,5,6,5,0,0,1,1,3,Laki-laki,Islam,Buton,0
+M075,3.23,3.11,0,0,0,0,3,0,3,2,0,0,1,1,5,Perempuan,Kristen,Kolaka,0
+M076,3.27,3.3,0,0,0,0,0,1,5,2,1,0,0,1,1,Perempuan,Islam,Bombana,1
+M077,3.04,2.83,1,0,0,0,0,5,1,2,1,0,0,1,1,Perempuan,Islam,Konawe Selatan,0
+M078,3.24,3.37,0,0,0,0,3,0,3,0,0,0,1,4,5,Perempuan,Islam,Buton,0
+M079,2.81,2.99,0,0,1,0,3,0,0,5,0,0,1,5,6,Perempuan,Islam,Buton Utara,0
+M080,3.27,3.03,0,1,1,0,1,0,0,6,0,1,0,1,1,Perempuan,Islam,Bombana,1
+M081,1.74,1.83,0,0,0,0,0,3,1,1,1,0,0,6,6,Perempuan,Islam,Bombana,0
+M082,3.71,3.69,1,3,1,0,0,0,6,3,0,1,0,1,2,Laki-laki,Islam,Konawe Kepulauan,0
+M083,3.32,3.46,0,0,0,0,0,0,3,3,0,0,1,1,1,Laki-laki,Islam,Baubau,0
+M084,3.08,3.23,0,0,0,0,0,2,0,5,1,0,0,4,5,Laki-laki,Islam,Buton Utara,0
+M085,2.79,2.58,0,0,0,0,6,0,2,3,0,0,1,1,1,Laki-laki,Islam,Konawe Utara,0
+M086,3.93,3.85,0,0,0,0,6,0,5,4,0,0,1,1,4,Perempuan,Islam,Buton Utara,0
+M087,3.93,4.0,0,4,1,0,1,2,6,0,0,0,1,3,3,Perempuan,Islam,Buton Selatan,1
+M088,3.16,3.4,1,0,0,0,3,6,6,3,0,0,1,4,5,Laki-laki,Islam,Buton Utara,0
+M089,3.28,3.4,0,5,1,0,6,0,6,6,0,0,1,5,6,Laki-laki,Islam,Konawe Kepulauan,0
+M090,3.06,2.87,0,0,0,0,3,0,0,1,0,0,1,2,5,Laki-laki,Islam,Wakatobi,0
+M091,2.82,2.63,0,0,0,0,6,0,5,0,0,0,1,4,4,Laki-laki,Islam,Konawe Kepulauan,0
+M092,3.21,3.44,0,0,0,0,0,0,3,2,1,0,0,3,3,Perempuan,Islam,Kolaka,0
+M093,3.65,3.65,3,0,0,0,5,6,0,1,0,0,1,2,3,Laki-laki,Islam,Buton Tengah,1
+M094,2.86,3.08,0,1,1,0,4,3,1,4,0,0,1,4,6,Perempuan,Kristen,Konawe Selatan,0
+M095,3.94,3.87,2,0,0,0,6,0,6,0,0,0,1,1,1,Perempuan,Islam,Kolaka Utara,0
+M096,2.8,2.86,0,0,0,0,0,2,6,5,1,0,0,2,6,Laki-laki,Islam,Kolaka Utara,0
+M097,2.48,2.51,0,0,0,0,4,6,0,1,0,0,1,1,4,Perempuan,Islam,Kendari,0
+M098,3.81,3.91,5,3,1,0,7,0,3,2,0,0,1,1,1,Laki-laki,Islam,Konawe Utara,0
+M099,2.95,2.93,0,0,0,0,0,6,1,1,1,0,0,5,5,Perempuan,Kristen,Kolaka Utara,0
+M100,3.29,3.2,0,3,1,0,2,2,2,6,0,0,1,1,3,Perempuan,Islam,Kolaka Timur,1
+M101,2.89,3.13,0,0,0,0,2,4,4,1,0,0,1,1,2,Laki-laki,Islam,Buton Selatan,0
+M102,3.73,3.59,2,5,1,0,3,0,0,1,0,0,1,1,1,Laki-laki,Islam,Konawe Utara,1
+M103,2.48,2.23,0,0,0,0,6,0,6,6,0,0,1,1,1,Laki-laki,Hindu,Muna,0
+M104,2.01,2.21,0,0,0,0,5,1,6,6,0,0,1,2,2,Perempuan,Islam,Kendari,0
+M105,3.06,3.21,0,0,1,0,7,0,5,3,0,0,1,3,3,Laki-laki,Islam,Buton Utara,0
+M106,3.05,3.22,0,2,1,0,3,0,1,0,0,0,1,2,5,Perempuan,Kristen,Konawe,0
+M107,3.81,3.71,3,2,1,0,0,0,3,6,0,0,1,3,6,Laki-laki,Islam,Kendari,1
+M108,3.75,3.8,2,0,0,0,0,0,1,3,1,0,0,1,3,Laki-laki,Islam,Konawe Selatan,1
+M109,3.37,3.4,0,4,1,0,0,0,6,3,1,0,0,2,2,Perempuan,Islam,Wakatobi,1
+M110,1.78,1.44,0,0,0,0,4,7,0,5,0,0,1,2,3,Laki-laki,Islam,Konawe Kepulauan,0
+M111,3.33,3.43,1,0,1,0,0,4,0,2,1,0,0,4,5,Perempuan,Islam,Konawe Utara,0
+M112,3.2,3.0,0,0,1,0,1,0,0,1,0,1,0,3,6,Laki-laki,Islam,Konawe Kepulauan,0
+M113,3.04,2.95,0,0,0,0,5,0,4,0,0,0,1,1,1,Perempuan,Islam,Konawe Selatan,0
+M114,3.68,3.77,3,4,1,0,3,0,4,6,0,0,1,4,6,Perempuan,Hindu,Buton Utara,1
+M115,3.79,3.69,3,5,1,0,4,0,6,6,0,0,1,4,6,Laki-laki,Islam,Muna,1
+M116,1.87,1.98,0,0,0,0,0,0,0,1,1,0,0,2,2,Perempuan,Islam,Konawe Selatan,0
+M117,2.78,2.5,0,0,1,0,5,6,0,5,0,0,1,2,3,Laki-laki,Islam,Kolaka Utara,0
+M118,3.83,3.87,1,0,0,1,1,1,1,5,0,0,0,5,5,Perempuan,Islam,Kolaka Timur,1
+M119,3.28,3.29,1,3,1,0,0,4,2,0,1,0,0,1,5,Laki-laki,Islam,Baubau,0
+M120,3.11,2.89,0,1,0,0,4,2,5,0,0,0,1,1,1,Laki-laki,Islam,Konawe,0
+M121,1.95,1.98,0,1,0,0,3,4,4,6,0,0,1,4,6,Laki-laki,Islam,Bombana,0
+M122,3.35,3.11,1,1,0,0,2,5,6,5,0,0,1,5,5,Perempuan,Islam,Kolaka Utara,0
+M123,3.73,3.68,0,0,0,0,4,0,3,4,0,0,1,3,6,Perempuan,Islam,Buton Tengah,0
+M124,3.88,3.89,0,0,0,0,2,6,6,6,0,0,1,3,6,Laki-laki,Islam,Konawe Kepulauan,0
+M125,3.48,3.61,0,0,1,1,0,0,4,5,1,0,0,2,2,Laki-laki,Islam,Kolaka Utara,0
+M126,3.45,3.46,0,0,1,0,0,4,2,0,1,0,0,1,5,Perempuan,Islam,Konawe,0
+M127,3.02,2.86,0,0,1,0,4,4,2,1,0,0,1,3,5,Perempuan,Islam,Buton Tengah,0
+M128,2.81,3.04,0,0,1,0,4,0,4,0,0,0,1,3,4,Perempuan,Islam,Kendari,0
+M129,3.32,3.33,1,2,1,0,2,5,3,1,0,0,1,4,4,Perempuan,Islam,Konawe Utara,0
+M130,3.11,2.93,0,3,1,0,6,0,6,5,0,0,1,2,3,Laki-laki,Katolik,Baubau,0
+M131,1.69,1.76,0,0,0,0,2,0,3,4,0,0,1,2,3,Perempuan,Islam,Kolaka Timur,0
+M132,3.7,3.62,4,2,1,0,6,0,0,3,0,0,1,1,4,Laki-laki,Islam,Konawe Kepulauan,1
+M133,3.22,2.92,0,0,1,0,4,0,0,2,0,0,1,2,3,Perempuan,Islam,Konawe Kepulauan,0
+M134,3.66,3.7,1,0,0,0,3,3,6,2,0,0,1,4,6,Perempuan,Islam,Wakatobi,0
+M135,2.94,3.16,1,0,1,0,4,2,2,0,0,0,1,4,4,Laki-laki,Islam,Buton Selatan,0
+M136,3.93,3.95,0,0,0,0,6,2,2,3,0,0,1,2,2,Perempuan,Islam,Muna,0
+M137,3.49,3.73,0,1,1,1,4,0,0,1,0,0,1,1,1,Laki-laki,Kristen,Wakatobi,1
+M138,2.15,2.16,0,0,0,0,3,0,2,1,0,0,1,2,2,Laki-laki,Islam,Baubau,0
+M139,3.89,3.99,6,5,1,1,3,0,4,3,0,0,0,6,6,Laki-laki,Islam,Wakatobi,1
+M140,3.38,3.17,0,3,1,0,5,4,3,3,0,0,1,1,2,Laki-laki,Islam,Buton Selatan,0
+M141,3.25,3.15,0,0,0,0,1,0,3,6,0,0,1,2,2,Perempuan,Islam,Konawe Selatan,0
+M142,3.45,3.49,2,0,0,0,0,0,4,0,0,0,1,2,4,Perempuan,Islam,Baubau,1
+M143,3.25,3.25,0,3,1,0,5,0,0,1,0,0,1,2,4,Perempuan,Islam,Buton,0
+M144,2.03,2.12,0,0,0,0,5,4,5,1,0,0,1,5,6,Perempuan,Islam,Baubau,0
+M145,3.86,3.87,4,5,1,0,6,3,5,3,0,0,1,2,4,Laki-laki,Islam,Konawe Utara,1
+M146,3.33,3.27,0,0,1,0,1,2,1,6,0,0,1,4,6,Laki-laki,Islam,Konawe Selatan,0
+M147,3.81,3.9,5,3,1,1,4,2,0,2,0,0,1,2,2,Perempuan,Islam,Kendari,0
+M148,3.5,3.23,0,1,0,0,4,6,3,0,0,0,0,5,6,Laki-laki,Islam,Kolaka Timur,0
+M149,2.83,2.83,0,0,1,0,3,0,1,1,0,0,1,1,2,Perempuan,Islam,Konawe Selatan,0
+M150,3.06,2.97,0,0,0,0,6,3,0,4,0,0,1,2,5,Laki-laki,Islam,Wakatobi,0
+M151,3.34,3.3,0,0,1,0,1,0,0,6,0,0,1,2,6,Perempuan,Islam,Buton,1
+M152,2.17,1.89,0,0,0,0,4,0,2,6,0,1,0,2,2,Perempuan,Islam,Wakatobi,0
+M153,3.29,2.98,0,2,1,0,7,0,4,2,0,0,1,5,6,Perempuan,Islam,Kendari,0
+M154,3.12,3.16,0,0,0,0,2,1,6,3,0,0,1,2,6,Laki-laki,Islam,Kolaka Utara,0
+M155,2.81,2.95,0,0,0,0,6,0,5,2,0,0,1,1,4,Perempuan,Islam,Konawe Utara,0
+M156,3.19,3.33,0,0,1,0,3,0,6,6,0,0,1,2,5,Laki-laki,Islam,Konawe,0
+M157,3.17,3.21,0,0,1,0,6,4,6,4,0,0,1,1,6,Laki-laki,Islam,Baubau,0
+M158,2.99,3.03,1,0,0,0,6,0,5,1,0,0,1,1,1,Perempuan,Islam,Baubau,0
+M159,3.05,3.07,0,1,1,0,0,6,1,4,0,0,1,5,6,Laki-laki,Islam,Buton Utara,0
+M160,2.41,2.42,0,0,0,0,0,0,6,4,1,1,0,2,2,Laki-laki,Islam,Konawe Kepulauan,0
+M161,2.82,2.56,0,1,0,0,6,2,5,1,0,0,1,6,6,Laki-laki,Islam,Buton Tengah,0
+M162,1.92,2.16,0,0,1,0,2,0,5,2,0,0,1,6,6,Laki-laki,Islam,Buton Utara,0
+M163,3.37,3.49,0,0,0,0,6,6,0,6,0,0,1,3,4,Perempuan,Islam,Kolaka Utara,0
+M164,2.99,3.09,0,0,0,0,6,3,6,3,0,0,1,3,6,Laki-laki,Islam,Buton Tengah,0
+M165,3.05,3.04,0,4,1,0,5,1,6,1,0,0,1,3,6,Laki-laki,Islam,Muna Barat,0
+M166,3.47,3.2,0,4,1,0,2,0,6,3,0,0,1,3,3,Perempuan,Hindu,Kendari,0
+M167,3.07,3.26,0,0,0,0,0,0,6,2,1,0,0,3,5,Laki-laki,Islam,Buton,0
+M168,3.81,3.78,5,3,1,0,5,0,0,4,0,0,1,2,3,Laki-laki,Kristen,Kendari,1
+M169,3.9,3.85,0,0,0,1,6,0,2,0,0,0,1,3,5,Perempuan,Islam,Konawe Utara,0
+M170,3.92,3.79,5,1,1,0,4,0,4,5,0,0,0,2,4,Perempuan,Islam,Muna Barat,1
+M171,3.12,3.16,0,0,1,0,2,0,0,4,0,0,1,1,1,Perempuan,Islam,Konawe Selatan,0
+M172,3.71,3.64,1,0,0,0,3,3,6,5,0,0,1,4,5,Laki-laki,Islam,Kolaka Utara,1
+M173,3.28,3.16,0,0,0,0,5,0,5,2,0,0,1,5,5,Laki-laki,Katolik,Konawe Selatan,0
+M174,2.0,1.63,0,0,0,0,3,3,2,4,0,0,1,1,3,Laki-laki,Islam,Konawe Selatan,0
+M175,3.25,2.98,0,0,1,0,1,6,6,0,0,0,1,1,4,Laki-laki,Islam,Kolaka Utara,0
+M176,2.84,2.79,0,0,0,0,1,0,5,5,0,0,1,4,6,Perempuan,Islam,Baubau,0
+M177,3.87,3.73,6,5,1,0,1,1,6,3,0,0,1,3,3,Perempuan,Islam,Buton,0
+M178,2.84,3.01,0,0,0,0,2,4,4,2,0,0,1,2,3,Perempuan,Islam,Kolaka Timur,0
+M179,2.16,1.72,0,0,0,1,7,3,6,2,0,0,1,1,1,Perempuan,Hindu,Baubau,0
+M180,2.78,2.77,0,0,1,0,4,3,1,0,0,0,1,4,4,Laki-laki,Islam,Muna Barat,0
+M181,3.28,3.31,0,1,0,0,0,0,1,6,0,0,1,1,1,Perempuan,Islam,Wakatobi,1
+M182,3.34,3.59,0,5,1,1,3,0,4,1,0,0,1,1,1,Perempuan,Islam,Kolaka,0
+M183,2.16,2.06,0,0,0,0,2,4,5,0,0,0,1,1,4,Perempuan,Islam,Konawe Kepulauan,0
+M184,3.05,3.17,0,0,1,0,3,0,2,5,0,0,1,1,4,Perempuan,Islam,Konawe,0
+M185,3.67,3.73,0,0,0,0,6,4,2,3,0,0,1,3,4,Laki-laki,Islam,Buton Tengah,0
+M186,3.21,3.06,0,3,1,0,0,5,6,2,1,0,0,3,5,Laki-laki,Islam,Muna,0
+M187,1.7,1.52,0,0,0,0,2,0,5,0,0,0,1,2,2,Laki-laki,Islam,Kendari,0
+M188,3.57,3.72,2,0,0,0,0,0,0,2,1,0,0,1,1,Laki-laki,Islam,Kolaka Timur,1
+M189,2.38,2.44,0,0,0,0,6,2,6,2,0,0,1,6,6,Laki-laki,Islam,Konawe Selatan,0
+M190,3.16,2.86,0,0,1,0,6,0,2,0,0,0,1,2,2,Laki-laki,Islam,Konawe Kepulauan,0
+M191,3.1,3.19,0,0,0,0,5,1,6,3,0,0,1,1,1,Laki-laki,Islam,Buton Selatan,0
+M192,3.14,2.85,0,0,0,0,0,4,2,2,1,0,0,3,3,Laki-laki,Islam,Muna Barat,0
+M193,3.52,3.35,0,0,0,0,4,0,3,6,0,1,0,2,4,Laki-laki,Islam,Buton Selatan,1
+M194,1.89,1.97,0,0,0,0,3,5,6,3,0,0,1,1,1,Laki-laki,Islam,Baubau,0
+M195,3.15,3.35,0,0,0,0,7,0,0,1,0,0,1,1,2,Perempuan,Islam,Buton Utara,0
+M196,3.89,3.95,2,4,1,0,6,0,6,5,0,0,1,4,5,Laki-laki,Islam,Kolaka Utara,0
+M197,3.53,3.3,0,1,1,0,0,0,0,0,1,0,0,1,1,Laki-laki,Islam,Kendari,1
+M198,3.78,3.89,0,0,0,0,6,0,1,2,0,1,0,2,2,Perempuan,Islam,Baubau,0
+M199,3.04,2.95,0,0,0,1,0,0,0,1,1,0,0,1,1,Laki-laki,Islam,Baubau,0
+M200,3.81,3.68,2,5,1,0,5,4,2,3,0,0,1,2,4,Laki-laki,Islam,Buton Tengah,1
+M201,3.02,3.12,0,0,1,1,1,4,2,4,0,0,1,3,6,Perempuan,Islam,Buton Selatan,0
+M202,3.93,3.89,4,1,1,0,1,0,4,6,0,0,1,1,1,Perempuan,Islam,Konawe Utara,1
+M203,3.18,3.37,0,0,0,0,2,5,3,3,0,0,1,3,3,Laki-laki,Islam,Konawe Selatan,0
+M204,3.04,2.91,0,3,1,0,4,0,2,4,0,1,0,2,6,Laki-laki,Islam,Baubau,0
+M205,1.66,1.87,0,0,0,0,0,5,2,1,1,0,0,1,1,Perempuan,Islam,Konawe Selatan,0
+M206,2.9,2.73,0,0,1,0,0,0,4,0,1,0,0,2,3,Perempuan,Kristen,Kolaka Utara,0
+M207,3.46,3.3,0,0,0,0,3,1,0,2,0,0,1,3,3,Perempuan,Islam,Kolaka Timur,0
+M208,3.33,3.26,0,3,1,0,6,2,1,1,0,0,1,1,1,Laki-laki,Islam,Konawe,0
+M209,3.37,3.24,1,5,1,0,4,2,1,1,0,0,1,5,5,Perempuan,Islam,Muna,0
+M210,2.99,2.86,0,0,1,0,6,0,6,6,0,0,1,5,5,Laki-laki,Islam,Konawe,0
+M211,2.99,3.06,0,0,0,0,4,5,0,4,0,0,1,5,6,Laki-laki,Islam,Konawe Selatan,0
+M212,2.81,2.78,0,0,0,1,4,3,4,3,0,0,1,1,4,Perempuan,Islam,Baubau,0
+M213,3.68,3.72,3,3,1,0,3,0,0,4,0,1,0,4,5,Perempuan,Islam,Muna Barat,1
+M214,3.08,3.08,0,1,1,1,0,2,4,4,1,0,0,1,1,Laki-laki,Islam,Buton Tengah,0
+M215,3.88,3.77,0,0,0,1,0,0,1,6,1,0,0,5,5,Laki-laki,Islam,Kolaka Utara,1
+M216,3.38,3.22,0,4,1,0,0,2,0,0,1,0,0,1,4,Laki-laki,Islam,Buton,1
+M217,2.91,3.04,0,4,1,1,0,0,6,4,0,0,1,1,1,Laki-laki,Islam,Kolaka,0
+M218,2.77,2.59,0,0,0,0,2,0,4,0,0,0,1,1,1,Perempuan,Islam,Baubau,0
+M219,3.45,3.57,0,0,0,0,1,0,2,1,0,1,0,1,1,Laki-laki,Hindu,Buton Tengah,1
+M220,2.97,2.71,0,1,1,0,0,5,4,6,1,0,0,2,6,Laki-laki,Islam,Kolaka Timur,0
+M221,3.61,3.69,0,0,0,0,0,0,4,6,1,0,0,4,5,Perempuan,Kristen,Bombana,1
+M222,2.97,2.74,0,0,0,0,1,1,1,4,0,0,1,5,5,Laki-laki,Islam,Kolaka,0
+M223,3.27,3.3,0,2,1,0,1,0,6,0,0,0,1,3,5,Laki-laki,Islam,Muna,0
+M224,2.41,2.3,0,0,0,1,4,5,0,3,0,0,1,4,4,Laki-laki,Islam,Bombana,0
+M225,3.73,3.53,1,0,0,0,0,0,5,6,1,0,0,1,5,Perempuan,Islam,Buton,0
+M226,3.39,3.5,0,0,1,0,2,7,3,6,0,0,1,2,3,Perempuan,Hindu,Kolaka Utara,0
+M227,3.84,3.83,6,1,1,0,5,4,2,3,0,0,0,1,1,Perempuan,Islam,Buton Utara,0
+M228,3.84,3.86,3,5,1,0,5,0,2,3,0,0,1,4,5,Laki-laki,Islam,Muna Barat,1
+M229,1.69,1.68,0,0,0,0,0,0,6,3,1,0,0,4,4,Laki-laki,Islam,Buton Tengah,0
+M230,3.94,3.96,0,0,0,0,4,5,3,4,0,0,1,1,3,Perempuan,Islam,Bombana,0
+M231,3.16,3.41,0,1,0,0,3,1,2,2,0,0,1,3,5,Perempuan,Kristen,Muna,0
+M232,2.9,3.07,0,0,1,0,1,7,2,2,0,0,1,2,3,Perempuan,Islam,Buton,0
+M233,2.87,2.93,0,0,0,0,0,3,0,1,1,0,0,1,1,Laki-laki,Islam,Kolaka,0
+M234,3.17,3.24,0,3,1,0,0,7,1,5,1,0,0,5,5,Laki-laki,Islam,Kolaka Utara,0
+M235,2.6,2.2,0,0,0,0,0,0,6,5,1,0,0,6,6,Perempuan,Islam,Muna,0
+M236,3.54,3.39,3,0,0,1,3,0,2,3,0,1,0,3,6,Laki-laki,Islam,Buton Tengah,1
+M237,1.75,1.64,0,0,0,0,2,0,6,4,0,0,1,2,2,Perempuan,Islam,Muna Barat,0
+M238,2.81,2.6,1,0,0,0,6,4,1,0,0,0,1,2,2,Perempuan,Islam,Buton Utara,0
+M239,3.76,3.71,5,2,1,0,5,0,1,1,0,0,1,3,4,Perempuan,Islam,Kolaka Timur,1
+M240,3.53,3.55,0,4,1,0,2,0,1,3,0,1,0,1,1,Perempuan,Islam,Konawe,0
+M241,3.17,3.13,0,0,0,0,4,4,6,1,0,0,1,6,6,Laki-laki,Islam,Baubau,0
+M242,2.8,2.61,0,0,0,0,0,6,6,5,1,0,0,3,4,Perempuan,Islam,Kendari,0
+M243,3.14,2.94,0,0,0,0,4,4,1,2,0,0,1,3,3,Laki-laki,Islam,Kolaka Utara,0
+M244,3.5,3.17,0,2,1,0,2,0,3,0,0,0,1,3,3,Perempuan,Kristen,Konawe Utara,0
+M245,3.69,3.67,1,0,0,0,6,5,1,4,0,0,1,2,6,Laki-laki,Islam,Kolaka,0
+M246,3.03,3.19,0,0,0,0,7,4,5,3,0,0,1,3,4,Laki-laki,Islam,Kendari,0
+M247,1.76,1.55,0,0,0,0,6,1,2,1,0,0,1,1,3,Laki-laki,Islam,Buton Selatan,0
+M248,3.44,3.66,0,2,1,0,6,0,0,0,0,0,0,1,5,Perempuan,Islam,Buton,0
+M249,3.3,3.41,0,0,0,0,4,0,2,5,0,0,0,1,6,Perempuan,Katolik,Konawe Kepulauan,0
+M250,3.22,3.21,0,0,0,0,1,3,5,3,0,0,1,5,6,Perempuan,Islam,Kendari,0
+M251,1.73,1.35,0,0,0,0,5,1,1,4,0,0,1,1,5,Perempuan,Islam,Baubau,0
+M252,3.9,4.0,5,3,1,0,5,5,4,3,0,0,1,3,5,Laki-laki,Kristen,Kolaka Timur,1
+M253,3.02,3.04,0,0,0,0,0,0,4,3,1,0,0,2,5,Perempuan,Islam,Konawe,0
+M254,3.82,3.89,1,0,0,0,0,5,1,4,1,0,0,1,1,Laki-laki,Islam,Konawe,1
+M255,3.35,3.43,0,0,0,0,5,0,0,0,0,0,1,4,6,Laki-laki,Katolik,Buton Selatan,0
+M256,3.4,3.11,0,0,1,0,3,0,4,4,0,1,0,1,1,Laki-laki,Kristen,Wakatobi,0
+M257,3.5,3.18,0,5,1,0,4,0,1,2,0,0,1,1,1,Perempuan,Kristen,Wakatobi,0
+M258,3.35,3.4,1,2,1,0,6,0,6,0,0,0,1,1,1,Laki-laki,Islam,Kolaka Utara,0
+M259,3.33,3.48,1,1,1,0,3,4,4,3,0,0,1,1,1,Perempuan,Islam,Muna Barat,0
+M260,3.42,3.25,0,0,0,0,6,5,1,4,0,0,1,1,1,Perempuan,Islam,Kolaka Utara,0
+M261,2.22,2.38,0,0,0,0,3,3,5,3,0,0,1,1,4,Perempuan,Islam,Konawe Utara,0
+M262,3.77,3.89,5,5,1,0,6,4,6,0,0,0,1,3,6,Perempuan,Islam,Buton Utara,1
+M263,3.26,3.47,1,0,1,0,1,6,2,6,0,0,1,1,1,Perempuan,Islam,Kolaka Utara,0
+M264,3.59,3.4,3,0,0,0,4,0,6,1,0,0,1,1,1,Laki-laki,Islam,Konawe Kepulauan,1
+M265,3.82,3.97,1,0,0,0,3,6,3,4,0,0,1,1,1,Laki-laki,Islam,Kolaka,0
+M266,3.44,3.53,1,0,0,0,3,3,4,2,0,0,1,2,2,Perempuan,Islam,Muna,0
+M267,3.25,3.04,0,0,1,0,3,4,6,0,0,0,1,3,5,Laki-laki,Islam,Konawe Utara,0
+M268,3.3,3.1,0,3,1,0,0,0,3,1,1,1,0,3,3,Perempuan,Islam,Konawe Selatan,1
+M269,3.45,3.13,0,4,1,0,2,4,4,2,0,0,1,1,2,Laki-laki,Katolik,Kolaka Utara,0
+M270,3.47,3.61,3,0,0,0,5,0,3,0,0,0,1,2,2,Perempuan,Katolik,Kolaka Utara,0
+M271,2.35,1.96,0,0,0,0,6,2,4,3,0,0,1,3,5,Perempuan,Islam,Wakatobi,0
+M272,3.2,3.13,0,1,0,1,0,2,6,2,1,0,0,2,4,Laki-laki,Islam,Muna Barat,0
+M273,2.95,2.67,0,2,1,0,0,3,2,6,0,0,1,1,5,Perempuan,Islam,Kolaka Utara,0
+M274,3.7,3.6,4,1,1,0,3,6,3,3,0,0,1,4,6,Laki-laki,Islam,Kolaka Timur,1
+M275,3.6,3.47,0,0,0,0,4,0,3,3,0,1,0,1,1,Laki-laki,Islam,Konawe,0
+M276,3.85,3.96,3,3,1,0,1,4,6,5,0,0,1,2,3,Laki-laki,Islam,Kolaka Utara,0
+M277,3.86,3.94,4,5,1,0,2,0,2,4,0,0,1,5,6,Perempuan,Islam,Kolaka Utara,0
+M278,3.76,3.83,6,1,1,0,3,0,4,1,0,0,1,4,6,Perempuan,Islam,Kolaka,1
+M279,2.87,2.69,0,0,1,0,0,1,0,1,0,0,1,5,6,Laki-laki,Islam,Muna,0
+M280,3.03,2.93,0,0,0,0,4,5,3,3,0,0,1,3,6,Perempuan,Islam,Buton Tengah,0
+M281,3.91,4.0,6,5,1,0,0,4,1,5,1,0,0,5,6,Laki-laki,Islam,Konawe,0
+M282,2.0,2.12,0,0,0,1,0,6,0,5,0,0,0,1,1,Laki-laki,Islam,Kolaka Utara,0
+M283,3.82,3.88,2,2,1,0,5,0,6,3,0,0,1,1,6,Perempuan,Islam,Bombana,1
+M284,2.97,3.02,0,0,0,0,6,4,5,4,0,0,1,1,1,Laki-laki,Islam,Muna Barat,0
+M285,3.81,3.71,2,2,1,1,1,6,6,0,0,0,1,2,2,Perempuan,Islam,Muna,1
+M286,3.38,3.13,0,0,1,0,4,7,3,5,0,0,1,6,6,Laki-laki,Kristen,Kolaka Utara,0
+M287,3.01,3.17,0,1,1,1,4,0,1,4,0,0,1,1,4,Perempuan,Islam,Muna,0
+M288,3.5,3.45,0,1,0,0,3,0,5,4,0,0,1,1,3,Laki-laki,Islam,Kendari,0
+M289,3.73,3.75,0,0,0,0,4,5,2,0,0,0,1,1,1,Laki-laki,Islam,Baubau,0
+M290,2.91,3.05,1,1,1,0,2,7,5,6,0,0,1,1,4,Laki-laki,Islam,Bombana,0
+M291,2.38,2.46,0,0,0,0,2,0,3,6,0,0,0,1,1,Perempuan,Islam,Kendari,0
+M292,2.15,2.1,0,0,1,0,3,0,1,1,0,0,1,4,6,Laki-laki,Katolik,Konawe Selatan,0
+M293,2.97,2.76,0,1,1,0,6,0,5,5,0,0,1,1,6,Laki-laki,Islam,Kolaka,0
+M294,3.22,3.31,0,0,0,0,4,5,0,4,0,0,1,4,5,Laki-laki,Islam,Muna Barat,0
+M295,3.24,2.97,0,5,1,0,0,4,5,6,1,0,0,2,2,Perempuan,Islam,Konawe Utara,0
+M296,3.73,3.85,0,0,0,0,4,5,5,2,0,0,1,1,2,Perempuan,Islam,Konawe Selatan,0
+M297,3.89,3.91,2,0,0,0,0,0,3,6,1,0,0,1,3,Laki-laki,Islam,Kendari,0
+M298,2.76,2.58,0,0,0,0,0,0,1,5,0,0,1,3,5,Laki-laki,Islam,Kolaka Timur,0
+M299,2.6,2.65,0,0,0,0,4,3,5,3,0,0,1,1,2,Perempuan,Islam,Kendari,0
+M300,2.41,2.03,0,0,1,0,3,6,1,4,0,0,1,1,1,Perempuan,Islam,Bombana,0
+M301,3.7,3.79,3,4,1,0,1,3,0,5,0,0,1,1,1,Perempuan,Islam,Buton Tengah,1
+M302,3.06,2.84,1,0,0,0,0,2,5,0,1,0,0,1,5,Perempuan,Islam,Buton Tengah,0
+M303,2.98,2.86,0,0,1,0,3,7,5,6,0,0,1,5,5,Perempuan,Islam,Buton Selatan,0
+M304,3.86,3.96,2,2,1,0,2,0,4,6,0,0,1,2,4,Laki-laki,Islam,Kendari,1
+M305,2.37,2.25,0,0,0,0,2,3,2,3,0,0,1,1,1,Laki-laki,Islam,Muna,0
+M306,3.7,3.6,5,2,1,0,5,0,0,1,0,0,1,2,3,Laki-laki,Islam,Kolaka Utara,1
+M307,3.5,3.41,1,0,0,0,5,0,6,4,0,1,0,1,1,Laki-laki,Islam,Muna Barat,1
+M308,3.55,3.52,1,4,1,0,2,3,1,3,0,0,1,1,1,Laki-laki,Kristen,Konawe Utara,0
+M309,3.51,3.66,2,0,0,0,3,0,3,6,0,0,1,5,6,Perempuan,Islam,Buton Utara,0
+M310,3.42,3.62,0,3,1,0,2,5,5,2,0,0,0,2,5,Perempuan,Islam,Buton,0
+M311,3.27,2.99,0,0,0,0,0,0,5,4,1,0,0,3,6,Perempuan,Islam,Bombana,1
+M312,1.83,1.4,0,0,0,0,1,0,1,1,0,0,1,1,4,Perempuan,Islam,Konawe,0
+M313,3.72,3.58,0,0,0,0,3,0,3,4,0,1,0,2,4,Laki-laki,Katolik,Konawe Selatan,0
+M314,3.4,3.29,0,5,1,0,0,1,2,0,1,0,0,1,4,Perempuan,Islam,Buton Utara,0
+M315,3.13,2.97,0,3,1,0,1,5,3,5,0,0,1,1,1,Perempuan,Islam,Kolaka,0
+M316,3.1,3.34,0,4,1,0,0,0,4,1,1,0,0,3,5,Laki-laki,Islam,Muna,0
+M317,1.9,1.76,0,1,0,0,1,0,1,0,0,0,1,1,2,Perempuan,Islam,Buton,0
+M318,2.2,2.32,0,0,0,0,6,6,4,0,0,0,0,4,4,Laki-laki,Islam,Konawe Selatan,0
+M319,3.22,2.97,0,0,0,0,6,0,5,2,0,0,1,1,1,Laki-laki,Islam,Wakatobi,0
+M320,3.72,3.83,2,1,1,0,4,3,1,3,0,0,1,1,2,Laki-laki,Islam,Buton Tengah,1
+M321,2.49,2.21,0,0,0,0,0,6,3,1,1,0,0,2,6,Perempuan,Katolik,Muna Barat,0
+M322,3.38,3.32,0,0,1,0,4,0,2,0,0,0,0,3,5,Perempuan,Islam,Muna Barat,0
+M323,3.76,3.7,0,0,0,1,4,5,6,5,0,0,1,2,5,Perempuan,Islam,Wakatobi,1
+M324,3.36,3.14,0,0,1,0,6,1,2,5,0,0,1,1,1,Perempuan,Islam,Konawe Selatan,0
+M325,2.5,2.54,0,0,0,0,3,0,4,3,0,0,1,2,4,Perempuan,Islam,Bombana,0
+M326,3.5,3.65,0,0,0,0,4,0,4,2,0,0,1,3,4,Perempuan,Islam,Konawe Selatan,0
+M327,3.69,3.51,0,0,0,0,0,0,3,6,1,0,0,4,4,Laki-laki,Islam,Kendari,1
+M328,2.81,2.99,0,0,0,0,0,3,3,0,0,0,1,1,2,Laki-laki,Islam,Konawe Selatan,0
+M329,3.01,2.79,0,0,0,0,6,0,6,2,0,0,1,1,3,Perempuan,Islam,Baubau,0
+M330,2.47,2.42,0,1,0,0,2,7,2,4,0,0,1,3,6,Perempuan,Islam,Konawe,0
+M331,3.38,3.56,0,3,1,0,1,0,1,1,0,0,1,6,6,Laki-laki,Islam,Muna Barat,0
+M332,3.4,3.24,0,0,1,0,6,0,3,2,0,0,1,1,1,Laki-laki,Islam,Muna Barat,0
+M333,3.86,3.97,3,4,1,0,5,3,4,4,0,0,1,1,1,Laki-laki,Islam,Konawe Utara,0
+M334,3.29,3.38,0,3,1,0,3,0,4,1,0,1,0,4,4,Laki-laki,Hindu,Muna Barat,0
+M335,2.51,2.47,0,0,0,0,1,6,5,1,0,0,0,5,5,Laki-laki,Islam,Kolaka Utara,0
+M336,3.54,3.69,0,0,0,0,2,4,0,1,0,0,1,2,2,Perempuan,Islam,Konawe Selatan,0
+M337,2.87,2.98,0,2,1,0,5,5,2,2,0,0,0,1,3,Perempuan,Islam,Buton Utara,0
+M338,2.93,2.74,0,0,0,0,1,0,5,1,0,0,1,4,6,Perempuan,Islam,Konawe Kepulauan,0
+M339,3.78,3.63,4,1,1,0,0,5,1,4,0,0,1,1,5,Laki-laki,Islam,Kendari,1
+M340,3.48,3.42,0,0,0,1,0,5,2,0,1,0,0,3,4,Laki-laki,Islam,Muna,0
+M341,3.29,3.06,0,2,1,0,1,2,3,2,0,0,0,4,6,Perempuan,Islam,Buton Tengah,0
+M342,2.82,2.95,0,0,0,0,0,4,2,3,1,0,0,2,4,Laki-laki,Islam,Muna,0
+M343,3.52,3.56,0,3,1,0,7,0,2,0,0,0,1,2,2,Laki-laki,Islam,Bombana,0
+M344,2.21,2.09,0,1,1,1,3,4,3,2,0,0,1,1,1,Laki-laki,Islam,Muna,0
+M345,2.04,2.06,0,0,0,0,2,5,2,5,0,0,1,1,1,Laki-laki,Islam,Bombana,0
+M346,3.01,2.91,0,5,1,0,0,0,5,2,1,0,0,3,3,Laki-laki,Islam,Kolaka,0
+M347,3.0,2.99,1,2,1,1,3,1,3,2,0,0,1,1,3,Laki-laki,Islam,Kendari,0
+M348,3.41,3.55,0,0,0,0,1,6,2,4,0,0,0,5,5,Laki-laki,Islam,Konawe Utara,0
+M349,3.78,3.69,6,2,1,0,4,0,4,3,0,0,1,4,4,Perempuan,Islam,Bombana,1
+M350,3.81,3.77,5,5,1,0,4,5,4,1,0,0,1,3,4,Laki-laki,Kristen,Buton Tengah,1
+M351,3.74,3.86,6,3,1,0,0,0,2,1,1,0,0,2,2,Perempuan,Islam,Konawe,0
+M352,2.38,2.6,0,0,0,0,1,0,5,6,0,0,0,1,1,Laki-laki,Islam,Kendari,0
+M353,3.26,3.31,0,0,0,0,6,5,6,3,0,0,1,2,4,Perempuan,Islam,Kolaka,0
+M354,3.49,3.54,0,4,1,1,3,4,5,0,0,0,1,2,6,Perempuan,Kristen,Wakatobi,0
+M355,3.74,3.77,0,0,0,0,6,0,2,2,0,0,1,1,4,Laki-laki,Islam,Kolaka Utara,0
+M356,3.9,4.0,0,0,0,0,0,6,3,5,1,0,0,1,1,Perempuan,Islam,Buton Tengah,0
+M357,3.94,4.0,5,5,1,0,3,3,1,0,0,0,1,1,1,Perempuan,Islam,Bombana,1
+M358,3.31,2.98,0,1,1,0,0,0,1,5,0,0,1,1,1,Perempuan,Islam,Kendari,0
+M359,3.41,3.06,0,2,1,1,3,5,2,0,0,0,1,2,2,Laki-laki,Islam,Buton,0
+M360,3.8,3.75,6,5,1,0,2,3,6,4,0,0,1,2,5,Laki-laki,Islam,Konawe Utara,1
+M361,2.54,2.6,0,0,0,0,4,0,4,3,0,0,1,1,1,Perempuan,Kristen,Konawe Kepulauan,0
+M362,3.0,2.96,0,1,0,0,5,6,3,5,0,0,1,5,5,Laki-laki,Islam,Muna,0
+M363,3.38,3.33,0,0,0,0,0,3,3,3,1,0,0,2,3,Perempuan,Kristen,Kolaka Utara,0
+M364,2.21,1.88,0,0,0,0,5,6,5,4,0,0,1,1,5,Laki-laki,Islam,Kendari,0
+M365,3.51,3.4,2,0,0,0,2,4,5,5,0,0,1,2,2,Laki-laki,Islam,Konawe Kepulauan,0
+M366,3.84,3.77,0,0,0,0,4,5,3,2,0,0,1,3,3,Perempuan,Islam,Kendari,0
+M367,3.04,2.99,0,0,1,1,4,0,0,5,0,0,1,2,6,Laki-laki,Islam,Kolaka Timur,0
+M368,2.81,2.9,0,0,0,1,4,6,0,6,0,0,1,2,3,Laki-laki,Islam,Bombana,0
+M369,3.59,3.62,0,0,0,0,3,0,1,1,0,0,1,5,6,Laki-laki,Islam,Buton,0
+M370,3.79,3.81,0,0,0,1,3,6,5,6,0,0,1,1,2,Laki-laki,Islam,Konawe Kepulauan,0
+M371,3.89,3.72,1,0,0,1,6,0,5,3,0,0,1,3,4,Perempuan,Islam,Konawe Utara,0
+M372,3.9,3.71,1,0,0,0,5,0,0,0,0,0,1,2,5,Perempuan,Islam,Konawe Utara,0
+M373,2.97,2.82,0,0,1,1,2,0,2,1,0,0,1,2,2,Laki-laki,Islam,Muna Barat,0
+M374,3.32,3.35,0,1,1,0,3,5,1,3,0,0,0,1,2,Perempuan,Islam,Konawe Utara,0
+M375,3.91,3.91,3,3,1,0,5,4,2,5,0,0,1,2,5,Laki-laki,Kristen,Kendari,1
+M376,2.26,2.33,0,1,0,0,3,0,6,0,0,1,0,3,4,Perempuan,Islam,Wakatobi,0
+M377,3.43,3.19,0,0,0,0,7,4,1,2,0,0,1,3,3,Laki-laki,Islam,Konawe Kepulauan,0
+M378,2.37,2.17,0,0,0,1,7,4,5,5,0,0,1,2,5,Laki-laki,Islam,Buton Utara,0
+M379,2.87,3.07,0,0,0,0,1,0,2,5,0,0,1,3,5,Perempuan,Islam,Kolaka,0
+M380,1.97,2.01,0,0,0,0,3,6,2,6,0,0,1,1,1,Perempuan,Islam,Kolaka Timur,0
+M381,2.99,2.99,0,0,0,0,1,0,2,4,0,0,1,2,4,Perempuan,Islam,Muna Barat,0
+M382,3.96,4.0,5,3,1,0,6,0,4,1,0,0,1,1,4,Perempuan,Islam,Konawe Selatan,0
+M383,3.92,3.92,5,5,1,0,4,0,0,2,0,0,1,6,6,Perempuan,Katolik,Buton Selatan,0
+M384,3.69,3.57,1,0,0,0,2,2,3,5,0,0,1,2,2,Perempuan,Islam,Konawe Kepulauan,1
+M385,3.0,2.99,0,0,1,0,4,0,1,6,0,0,1,3,4,Laki-laki,Islam,Buton Utara,0
+M386,2.04,1.87,0,0,1,0,3,1,3,2,0,0,1,1,1,Perempuan,Islam,Buton Selatan,0
+M387,2.85,2.78,0,1,0,1,6,0,0,5,0,0,1,2,6,Perempuan,Islam,Kolaka,0
+M388,3.32,3.46,1,0,0,0,1,5,3,1,0,0,1,1,3,Laki-laki,Islam,Baubau,0
+M389,3.22,3.4,0,0,1,0,3,2,2,3,0,0,1,4,4,Laki-laki,Islam,Buton Selatan,0
+M390,2.2,2.0,0,0,0,0,0,0,5,4,0,0,1,2,3,Laki-laki,Islam,Bombana,0
+M391,3.21,3.45,0,0,0,0,1,0,2,4,0,0,1,1,3,Laki-laki,Islam,Kolaka Utara,0
+M392,3.09,2.91,0,0,0,0,3,5,4,3,0,0,1,3,4,Perempuan,Islam,Kolaka Utara,0
+M393,3.02,2.86,0,0,0,0,2,6,2,2,0,0,1,1,5,Perempuan,Islam,Buton Selatan,0
+M394,2.96,3.21,0,1,0,0,1,0,3,3,0,0,1,3,4,Laki-laki,Islam,Kolaka,0
+M395,3.09,3.24,0,1,0,1,5,0,0,1,0,0,1,5,5,Laki-laki,Islam,Konawe Utara,0
+M396,2.07,2.18,0,0,0,1,5,2,1,0,0,0,1,4,5,Perempuan,Islam,Konawe Selatan,0
+M397,3.5,3.69,0,2,1,0,4,0,0,2,0,0,1,3,6,Perempuan,Islam,Kendari,0
+M398,3.7,3.8,3,4,1,0,6,5,6,0,0,0,1,1,2,Perempuan,Islam,Kolaka Utara,1
+M399,3.54,3.37,0,0,0,0,0,4,1,6,0,0,1,5,6,Laki-laki,Islam,Bombana,0
+M400,2.45,2.08,0,0,0,0,3,0,5,6,0,0,1,4,5,Laki-laki,Islam,Muna Barat,0
+M401,2.4,2.4,0,0,0,0,0,1,0,1,0,0,1,3,6,Perempuan,Islam,Buton Selatan,0
+M402,2.43,2.64,0,0,0,1,0,0,5,6,1,1,0,4,4,Perempuan,Islam,Muna,0
+M403,2.01,2.09,0,0,1,1,4,0,6,6,0,0,1,4,4,Laki-laki,Katolik,Kolaka,0
+M404,3.43,3.25,0,1,1,1,5,1,3,5,0,0,1,1,1,Perempuan,Islam,Kolaka,0
+M405,3.81,3.84,0,0,0,0,7,0,6,2,0,0,1,3,3,Perempuan,Islam,Buton Selatan,0
+M406,3.49,3.15,0,5,1,0,4,1,3,5,0,0,1,2,4,Perempuan,Islam,Konawe Kepulauan,0
+M407,3.8,3.76,1,0,0,0,4,0,3,4,0,0,1,1,1,Perempuan,Islam,Baubau,0
+M408,2.21,1.84,0,0,0,0,2,4,4,0,0,0,1,1,5,Laki-laki,Islam,Buton Tengah,0
+M409,2.76,2.57,0,1,0,1,0,0,6,1,1,0,0,3,5,Laki-laki,Islam,Buton Selatan,0
+M410,3.19,3.12,0,0,1,1,5,4,4,4,0,0,0,1,1,Laki-laki,Islam,Konawe Selatan,0
+M411,3.47,3.59,0,0,0,0,2,0,4,4,0,0,1,3,5,Perempuan,Islam,Bombana,0
+M412,3.22,3.1,0,3,1,0,0,0,2,4,1,0,0,2,3,Perempuan,Islam,Buton Utara,0
+M413,3.47,3.65,0,0,0,0,3,2,3,2,0,0,1,1,2,Perempuan,Islam,Buton Utara,0
+M414,3.87,3.8,2,1,1,1,6,0,5,2,0,0,0,1,1,Perempuan,Islam,Wakatobi,1
+M415,3.53,3.46,0,2,1,0,4,6,1,1,0,0,0,1,1,Laki-laki,Kristen,Kolaka,0
+M416,3.43,3.5,0,5,1,0,5,0,5,6,0,0,1,1,2,Perempuan,Islam,Buton Tengah,0
+M417,2.49,2.42,0,0,0,0,4,4,4,6,0,0,1,1,1,Laki-laki,Islam,Wakatobi,0
+M418,3.55,3.72,0,3,1,0,1,0,4,1,0,0,1,3,6,Perempuan,Islam,Konawe Kepulauan,1
+M419,3.8,3.94,3,0,0,0,6,0,4,1,0,0,1,4,6,Laki-laki,Islam,Kendari,0
+M420,3.8,3.83,0,0,0,0,3,0,5,6,0,1,0,4,4,Perempuan,Islam,Baubau,0
+M421,2.93,2.93,0,5,1,0,2,0,6,2,0,0,1,1,3,Laki-laki,Islam,Kolaka Utara,0
+M422,1.91,1.8,0,0,1,0,2,4,5,6,0,0,1,2,5,Laki-laki,Islam,Muna,0
+M423,3.13,3.25,0,0,0,0,3,0,4,0,0,0,1,2,4,Perempuan,Islam,Kolaka Utara,0
+M424,3.3,3.19,1,3,1,1,4,6,3,0,0,0,1,3,3,Perempuan,Islam,Konawe Kepulauan,0
+M425,3.91,3.79,1,0,0,0,4,0,5,0,0,1,0,2,3,Laki-laki,Islam,Kendari,0
+M426,3.07,3.05,0,0,1,0,4,5,3,4,0,0,1,1,6,Laki-laki,Islam,Kolaka,0
+M427,3.65,3.56,0,0,0,0,4,0,0,3,0,1,0,3,5,Laki-laki,Islam,Buton,0
+M428,3.22,3.45,0,5,1,0,5,2,2,0,0,0,1,1,2,Laki-laki,Islam,Muna Barat,0
+M429,3.21,2.92,0,0,1,0,3,6,0,4,0,0,1,3,5,Perempuan,Islam,Buton Utara,0
+M430,2.25,2.15,0,0,1,0,3,5,0,4,0,0,1,2,3,Laki-laki,Islam,Konawe,0
+M431,2.78,2.99,0,0,1,0,5,0,6,1,0,0,1,4,4,Perempuan,Islam,Konawe Utara,0
+M432,2.58,2.61,0,0,1,0,5,0,0,2,0,0,1,1,1,Laki-laki,Islam,Konawe,0
+M433,2.95,2.91,0,3,1,0,0,2,1,5,1,0,0,2,2,Laki-laki,Islam,Kolaka Utara,0
+M434,3.79,3.72,6,5,1,0,0,0,0,2,0,0,1,5,5,Perempuan,Islam,Konawe,1
+M435,2.11,2.35,0,0,0,0,0,0,1,4,0,0,1,1,5,Perempuan,Islam,Konawe Kepulauan,0
+M436,2.94,3.15,0,0,0,0,3,0,0,4,0,0,1,4,6,Perempuan,Islam,Bombana,0
+M437,2.2,1.91,0,0,0,0,2,0,5,4,0,0,1,1,6,Perempuan,Islam,Kolaka,0
+M438,3.58,3.69,0,0,0,1,2,0,2,2,0,0,1,6,6,Laki-laki,Islam,Bombana,0
+M439,1.87,1.71,0,0,0,0,5,3,5,0,0,0,1,3,3,Laki-laki,Islam,Kendari,0
+M440,3.21,3.43,0,0,0,0,3,5,3,5,0,0,1,1,2,Laki-laki,Islam,Kolaka,0
+M441,3.44,3.43,0,4,1,0,2,0,6,4,0,0,1,1,6,Laki-laki,Islam,Kolaka Timur,1
+M442,2.99,3.21,0,5,1,1,6,0,6,3,0,0,1,4,4,Laki-laki,Islam,Konawe Kepulauan,0
+M443,3.62,3.59,0,0,0,0,6,4,6,2,0,0,1,3,5,Perempuan,Islam,Muna,0
+M444,3.94,3.93,6,2,1,0,3,0,5,1,0,0,1,1,1,Laki-laki,Katolik,Konawe Selatan,1
+M445,3.47,3.44,0,0,0,0,5,0,3,0,0,0,1,1,2,Perempuan,Islam,Muna,0
+M446,3.5,3.67,0,0,0,0,0,4,0,2,0,0,1,1,6,Perempuan,Islam,Baubau,0
+M447,3.86,3.89,0,0,0,0,0,5,6,4,0,0,1,2,4,Perempuan,Islam,Kolaka Utara,1
+M448,2.81,2.95,0,0,0,0,3,0,5,0,0,0,1,4,5,Perempuan,Islam,Kolaka Timur,0
+M449,3.82,3.68,6,4,1,0,3,5,5,5,0,0,1,3,3,Perempuan,Islam,Kendari,1
+M450,2.91,2.69,0,0,0,0,3,0,1,5,0,0,1,2,4,Perempuan,Islam,Buton Utara,0
+M451,3.02,3.03,0,0,1,0,0,0,5,3,0,0,1,3,4,Laki-laki,Islam,Buton Tengah,0
+M452,3.16,2.87,0,5,1,0,3,5,0,3,0,0,1,1,2,Perempuan,Islam,Wakatobi,0
+M453,3.04,2.79,1,0,0,0,1,4,1,2,0,0,1,1,1,Perempuan,Islam,Buton Utara,0
+M454,2.97,2.88,0,0,0,0,4,2,5,4,0,0,1,4,5,Laki-laki,Islam,Konawe Utara,0
+M455,2.57,2.59,0,0,1,0,6,0,0,6,0,0,1,4,6,Perempuan,Islam,Buton,0
+M456,3.83,3.68,0,0,0,0,1,3,5,3,0,0,1,2,3,Perempuan,Islam,Buton Utara,0
+M457,2.88,2.8,0,4,1,0,4,0,0,1,0,0,1,2,3,Perempuan,Islam,Muna,0
+M458,3.1,3.32,0,0,1,0,5,3,2,1,0,0,0,1,1,Perempuan,Islam,Konawe,0
+M459,2.41,2.61,0,0,0,1,7,4,0,5,0,0,1,1,1,Laki-laki,Islam,Wakatobi,0
+M460,3.12,3.19,0,0,0,0,4,0,4,4,0,0,1,2,4,Laki-laki,Islam,Konawe Kepulauan,0
+M461,3.3,3.01,0,1,1,0,3,0,1,4,0,1,0,3,6,Perempuan,Islam,Muna Barat,0
+M462,2.9,3.11,0,0,0,0,6,0,6,6,0,0,1,1,3,Laki-laki,Islam,Buton Tengah,0
+M463,1.89,1.49,0,0,0,0,4,5,3,4,0,0,0,4,5,Perempuan,Kristen,Kolaka,0
+M464,3.6,3.44,3,0,0,0,4,6,5,4,0,0,1,1,1,Perempuan,Islam,Kolaka Utara,0
+M465,3.3,3.47,0,0,0,0,3,3,3,4,0,0,1,2,5,Perempuan,Islam,Buton Tengah,0
+M466,3.4,3.59,0,5,1,1,0,3,5,1,0,0,1,3,3,Laki-laki,Islam,Muna,0
+M467,3.57,3.38,1,0,0,1,0,0,5,6,1,0,0,2,6,Laki-laki,Islam,Buton Selatan,1
+M468,3.6,3.52,0,0,0,0,2,4,2,1,0,0,1,6,6,Laki-laki,Islam,Buton Selatan,0
+M469,2.42,2.29,0,0,0,0,2,5,2,2,0,0,1,3,3,Laki-laki,Islam,Buton Tengah,0
+M470,2.16,1.94,0,0,1,0,0,4,4,1,1,0,0,3,6,Perempuan,Islam,Kolaka Utara,0
+M471,2.96,2.9,0,2,1,0,0,7,3,2,1,0,0,1,5,Perempuan,Islam,Buton,0
+M472,3.75,3.77,4,1,1,1,7,0,1,3,0,0,1,1,2,Perempuan,Islam,Kendari,1
+M473,3.43,3.17,0,0,0,1,2,0,6,5,0,1,0,2,2,Perempuan,Islam,Kendari,0
+M474,3.73,3.87,0,0,0,0,7,0,5,5,0,0,1,3,5,Perempuan,Islam,Konawe,0
+M475,3.85,3.83,2,0,0,0,5,0,3,1,0,0,1,2,3,Perempuan,Islam,Wakatobi,0
+M476,3.05,3.08,0,4,1,0,7,3,5,6,0,0,1,4,5,Perempuan,Islam,Buton Selatan,0
+M477,3.26,3.21,0,0,1,0,2,1,0,0,0,0,1,4,4,Laki-laki,Islam,Konawe Kepulauan,0
+M478,3.38,3.47,1,0,0,0,0,0,0,4,1,0,0,2,2,Laki-laki,Islam,Buton Selatan,0
+M479,1.85,1.88,0,0,0,0,2,5,2,0,0,0,1,3,5,Laki-laki,Katolik,Bombana,0
+M480,2.98,3.23,0,4,1,1,3,0,4,4,0,0,1,2,2,Perempuan,Islam,Wakatobi,0
+M481,3.89,3.71,0,0,0,0,7,0,6,6,0,0,0,5,6,Laki-laki,Islam,Buton Tengah,0
+M482,3.79,3.71,1,0,0,1,2,0,5,3,0,0,1,1,1,Laki-laki,Islam,Kolaka Utara,0
+M483,3.91,3.83,0,0,0,1,0,0,0,2,0,1,0,1,1,Laki-laki,Islam,Kolaka Utara,0
+M484,3.86,3.94,0,0,0,0,3,6,6,6,0,0,0,6,6,Laki-laki,Islam,Bombana,0
+M485,3.52,3.5,0,0,0,0,6,2,0,2,0,0,1,4,6,Perempuan,Islam,Konawe Kepulauan,0
+M486,3.33,3.4,0,0,1,0,6,2,3,3,0,0,1,2,2,Laki-laki,Islam,Buton Utara,0
+M487,1.78,1.68,0,0,0,0,4,0,6,3,0,1,0,5,5,Perempuan,Islam,Buton,0
+M488,2.59,2.71,0,0,0,0,6,5,6,3,0,0,1,2,2,Perempuan,Islam,Baubau,0
+M489,3.39,3.21,0,4,1,0,2,0,4,5,0,0,1,4,5,Perempuan,Islam,Kendari,0
+M490,1.89,1.96,0,0,1,1,6,0,1,1,0,0,0,3,6,Perempuan,Islam,Kolaka,0
+M491,3.34,3.12,0,0,0,0,4,1,2,0,0,0,1,2,2,Perempuan,Islam,Buton Utara,0
+M492,2.9,2.57,0,4,1,0,7,4,6,2,0,0,1,5,5,Laki-laki,Islam,Wakatobi,0
+M493,2.8,2.8,0,1,0,1,2,0,6,3,0,0,1,5,5,Perempuan,Islam,Buton Utara,0
+M494,2.96,3.03,0,2,1,1,4,0,5,1,0,0,1,3,4,Laki-laki,Islam,Muna Barat,0
+M495,3.36,3.31,0,0,0,0,5,0,5,2,0,1,0,2,3,Perempuan,Islam,Kolaka Utara,0
+M496,3.73,3.67,2,4,1,0,0,0,1,0,1,0,0,3,5,Laki-laki,Islam,Kolaka Timur,0
+M497,3.89,3.99,1,0,0,1,2,0,6,2,0,0,1,1,1,Perempuan,Islam,Kendari,0
+M498,3.35,3.5,0,0,1,1,2,0,5,2,0,0,1,1,1,Laki-laki,Islam,Kolaka Timur,0
+M499,2.1,1.93,0,0,0,0,4,4,5,2,0,0,1,6,6,Laki-laki,Islam,Buton Tengah,0
+M500,3.21,2.96,0,3,1,1,6,5,5,3,0,0,1,3,3,Perempuan,Islam,Kendari,0
+M501,3.92,4.0,5,2,1,1,2,6,0,0,0,0,1,2,3,Perempuan,Islam,Baubau,0
+M502,2.96,3.12,1,1,1,0,2,0,5,3,0,0,1,1,5,Laki-laki,Islam,Wakatobi,0
+M503,3.77,3.77,0,0,0,0,2,0,2,3,0,0,1,2,6,Perempuan,Islam,Muna,0
+M504,2.13,1.9,0,0,0,0,3,0,1,6,0,0,1,5,6,Perempuan,Islam,Buton Selatan,0
+M505,3.24,3.04,0,0,0,0,0,0,3,1,0,0,1,3,3,Laki-laki,Islam,Konawe Selatan,0
+M506,3.11,2.82,0,0,0,0,4,5,1,5,0,0,1,3,5,Perempuan,Islam,Kolaka Utara,0
+M507,2.98,3.17,0,0,1,0,0,0,2,1,1,0,0,1,1,Laki-laki,Islam,Bombana,0
+M508,3.44,3.41,0,1,1,0,4,6,0,3,0,0,1,3,6,Laki-laki,Islam,Kendari,0
+M509,3.28,3.04,0,0,0,0,6,0,3,2,0,0,1,1,1,Perempuan,Islam,Buton Tengah,0
+M510,2.98,2.81,0,4,1,0,2,4,2,6,0,0,1,2,6,Perempuan,Islam,Buton Selatan,0
+M511,3.62,3.48,1,0,0,0,7,6,3,3,0,0,1,2,3,Laki-laki,Islam,Kolaka Utara,0
+M512,3.46,3.32,0,0,0,0,6,0,0,1,0,0,1,2,5,Laki-laki,Islam,Muna Barat,0
+M513,3.64,3.55,0,0,0,0,0,0,0,1,1,0,0,3,6,Laki-laki,Islam,Kolaka Utara,0
+M514,3.66,3.52,0,0,0,0,5,2,2,4,0,0,1,2,6,Perempuan,Islam,Baubau,0
+M515,3.29,3.38,0,2,1,1,1,0,2,3,0,0,1,6,6,Laki-laki,Islam,Kolaka Utara,0
+M516,2.89,2.65,0,2,1,0,6,0,1,0,0,0,1,1,4,Perempuan,Islam,Konawe Utara,0
+M517,3.34,3.08,0,0,0,0,2,5,3,1,0,0,0,1,2,Laki-laki,Islam,Bombana,0
+M518,3.79,3.8,3,5,1,1,2,7,4,6,0,0,1,1,3,Perempuan,Islam,Konawe Kepulauan,0
+M519,2.28,1.98,0,0,0,0,0,1,6,4,1,0,0,3,4,Laki-laki,Islam,Muna,0
+M520,3.4,3.46,0,0,0,1,5,0,2,0,0,0,1,4,5,Perempuan,Islam,Buton Selatan,0
+M521,2.9,2.68,1,0,1,0,2,5,6,4,0,0,1,3,6,Perempuan,Islam,Kolaka Timur,0
+M522,3.8,3.85,1,0,0,1,5,5,2,4,0,0,1,1,1,Perempuan,Islam,Konawe,0
+M523,3.18,3.31,0,0,1,0,6,0,5,2,0,0,1,2,3,Perempuan,Kristen,Buton,0
+M524,2.93,2.69,0,5,1,0,2,0,4,5,0,0,0,2,2,Perempuan,Islam,Muna Barat,0
+M525,3.17,3.36,0,1,0,0,0,6,5,1,1,0,0,4,5,Perempuan,Islam,Kendari,0
+M526,2.79,2.74,0,0,1,0,3,0,5,5,0,0,1,4,6,Laki-laki,Islam,Baubau,0
+M527,3.47,3.55,0,0,1,1,4,0,0,4,0,0,1,1,2,Laki-laki,Islam,Baubau,0
+M528,3.55,3.53,0,0,0,0,4,0,3,0,0,1,0,2,6,Perempuan,Islam,Kolaka,0
+M529,2.79,2.83,0,0,0,0,4,2,4,6,0,0,0,2,5,Perempuan,Islam,Kolaka,0
+M530,2.81,3.06,0,0,1,0,2,5,0,5,0,0,1,2,4,Perempuan,Kristen,Kendari,0
+M531,2.64,2.38,0,0,1,0,3,0,4,5,0,0,1,3,6,Perempuan,Islam,Muna,0
+M532,2.82,2.88,0,0,0,0,3,0,6,3,0,0,1,2,3,Perempuan,Islam,Konawe Kepulauan,0
+M533,2.19,2.44,0,0,0,1,0,2,4,2,0,0,1,1,1,Perempuan,Islam,Kendari,0
+M534,3.94,3.88,2,4,1,0,5,0,6,2,0,0,1,2,6,Laki-laki,Katolik,Kendari,0
+M535,3.73,3.78,0,0,0,0,4,0,5,1,0,0,1,1,2,Laki-laki,Islam,Kolaka,0
+M536,3.19,3.37,0,0,0,0,0,0,4,2,0,0,1,2,5,Perempuan,Islam,Konawe Selatan,0
+M537,2.03,1.77,0,0,0,1,5,5,5,6,0,0,1,2,2,Laki-laki,Islam,Buton Utara,0
+M538,3.44,3.55,0,0,1,0,0,0,2,2,0,0,1,1,1,Laki-laki,Katolik,Kolaka,0
+M539,1.8,1.38,0,0,0,0,5,4,1,6,0,0,1,1,1,Perempuan,Islam,Baubau,0
+M540,2.91,3.13,0,5,1,0,0,6,0,6,0,0,1,2,6,Perempuan,Islam,Buton Selatan,0
+M541,2.94,3.05,0,0,0,0,0,1,1,1,1,0,0,1,4,Laki-laki,Kristen,Muna,0
+M542,2.76,2.65,0,0,0,0,0,3,0,3,0,0,1,2,4,Laki-laki,Hindu,Buton,0
+M543,3.36,3.49,0,0,1,0,5,6,5,6,0,0,1,2,6,Perempuan,Islam,Kolaka Timur,0
+M544,3.83,3.9,0,0,0,1,2,0,3,2,0,0,1,6,6,Laki-laki,Islam,Konawe Utara,0
+M545,3.77,3.64,6,3,1,0,6,2,0,0,0,0,1,1,1,Laki-laki,Islam,Buton,0
+M546,1.97,1.68,0,0,0,0,0,2,5,5,1,0,0,5,5,Laki-laki,Islam,Kolaka,0
+M547,2.75,2.74,0,1,0,0,0,4,3,3,1,0,0,1,3,Perempuan,Islam,Wakatobi,0
+M548,2.78,2.51,0,0,0,0,2,0,3,0,0,0,1,1,3,Perempuan,Islam,Konawe Utara,0
+M549,2.43,2.44,0,0,0,0,0,0,6,1,1,0,0,1,3,Laki-laki,Islam,Konawe Kepulauan,0
+M550,2.9,2.97,1,3,1,0,4,0,3,6,0,0,1,4,6,Perempuan,Islam,Konawe Utara,0
+M551,3.44,3.64,0,3,1,0,5,6,4,5,0,0,1,2,2,Laki-laki,Islam,Konawe,0
+M552,3.57,3.56,1,0,0,1,4,6,4,6,0,0,0,2,3,Perempuan,Kristen,Buton,0
+M553,3.37,3.59,0,4,1,0,4,0,4,3,0,0,1,1,4,Perempuan,Islam,Baubau,0
+M554,3.86,3.69,0,0,0,0,7,0,5,2,0,0,1,5,6,Perempuan,Islam,Muna,0
+M555,3.4,3.27,1,4,1,0,7,0,6,3,0,0,1,5,6,Perempuan,Islam,Bombana,0
+M556,3.5,3.52,3,0,0,0,4,7,5,6,0,0,1,2,3,Perempuan,Islam,Buton Selatan,0
+M557,3.86,3.7,1,0,0,1,2,0,6,6,0,0,1,2,3,Laki-laki,Islam,Buton Selatan,0
+M558,3.68,3.58,2,1,1,0,7,6,5,3,0,0,1,4,5,Perempuan,Islam,Buton Utara,0
+M559,3.41,3.29,0,3,1,1,7,0,6,3,0,1,0,5,5,Laki-laki,Islam,Buton Tengah,0
+M560,3.38,3.38,0,0,1,1,4,5,0,4,0,0,1,4,5,Perempuan,Islam,Buton Selatan,0
+M561,3.02,3.22,0,0,1,1,4,0,5,6,0,0,0,4,5,Laki-laki,Islam,Kolaka Utara,0
+M562,2.11,1.98,0,0,0,1,3,0,1,1,0,0,1,3,4,Laki-laki,Islam,Buton Tengah,0
+M563,3.29,3.41,0,1,1,0,2,0,2,1,0,0,1,1,5,Laki-laki,Kristen,Bombana,0
+M564,3.0,3.24,0,0,1,0,1,2,1,6,0,0,1,1,1,Laki-laki,Islam,Buton Tengah,0
+M565,3.53,3.71,0,1,1,1,5,0,4,0,0,1,0,4,5,Laki-laki,Islam,Kolaka Timur,0
+M566,3.17,3.06,0,0,0,0,4,6,6,1,0,0,1,2,3,Perempuan,Islam,Kolaka Utara,0
+M567,1.84,1.48,0,0,0,0,0,0,3,0,0,0,1,5,6,Laki-laki,Islam,Wakatobi,0
+M568,1.78,1.76,0,1,0,0,5,3,0,6,0,0,1,4,6,Perempuan,Islam,Baubau,0
+M569,2.95,3.17,1,0,0,1,2,0,6,6,0,0,1,1,3,Perempuan,Islam,Baubau,0
+M570,3.51,3.45,0,0,0,0,5,0,0,5,0,1,0,1,1,Laki-laki,Islam,Buton Utara,0
+M571,3.66,3.47,2,0,0,0,3,3,4,1,0,0,1,2,5,Laki-laki,Katolik,Buton Utara,0
+M572,3.42,3.2,0,2,1,1,0,1,5,4,0,0,1,1,6,Laki-laki,Islam,Bombana,0
+M573,3.89,3.8,0,0,0,0,2,0,4,5,0,0,1,1,3,Perempuan,Islam,Konawe,0
+M574,3.91,3.8,3,0,0,0,2,1,0,3,0,0,0,1,5,Laki-laki,Islam,Kendari,0
+M575,3.44,3.4,0,0,0,0,4,5,3,6,0,0,1,1,2,Perempuan,Islam,Wakatobi,0
+M576,3.46,3.17,0,0,0,0,0,4,1,2,1,0,0,1,2,Laki-laki,Islam,Buton Tengah,0
+M577,3.97,3.94,3,4,1,0,2,5,1,5,0,0,1,1,6,Perempuan,Islam,Bombana,0
+M578,3.05,2.86,1,0,1,0,1,6,3,6,0,0,1,1,6,Laki-laki,Islam,Buton Tengah,0
+M579,3.79,3.79,3,3,1,1,5,0,1,5,0,0,1,2,3,Laki-laki,Islam,Kolaka Utara,0
+M580,2.27,1.98,0,0,1,0,6,0,6,6,0,0,1,6,6,Laki-laki,Katolik,Konawe Utara,0
+M581,3.83,3.73,0,0,0,0,4,0,4,4,0,0,1,1,6,Perempuan,Islam,Wakatobi,0
+M582,3.42,3.2,0,2,1,1,6,4,5,1,0,0,1,3,6,Laki-laki,Islam,Konawe Kepulauan,0
